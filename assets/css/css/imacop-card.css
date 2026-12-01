@@ -1,0 +1,191 @@
+/* ==========================================================
+   Tarjeta de promoción estilo Imacop — compartida por el sitio
+   (publicidad.php) y por el admin (admin/paquetes.php).
+
+   PALETA: regla 60-30-10
+     60%  --imc-bg / --imc-card      fondo y superficies neutras
+     30%  --imc-text / --imc-brand   texto, estructura y etiquetas
+     10%  --imc-accent               acciones (Descargar, favoritos)
+
+   Para cambiar de paleta basta con poner en <html> el atributo:
+     data-paleta="colonial"   (menta y terracota, por defecto)
+     data-paleta="caribe"     (blanco limpio, teal y ocre)
+     data-paleta="arena"      (arena, olivo y coral)
+   ========================================================== */
+:root, :root[data-paleta="colonial"] {
+    --imc-bg: #F4F7F6;
+    --imc-card: #FFFFFF;
+    --imc-text: #1F3A3A;
+    --imc-body: #3d5654;
+    --imc-muted-text: #8aa19e;
+    --imc-line: #d8e4e1;
+    --imc-soft: #edf3f2;            /* fondos suaves: botones de documento, hover */
+    --imc-brand: #2A8C82;
+    --imc-brand-soft: #d7ece8;      /* fondo pastel de etiquetas */
+    --imc-brand-ink: #185a53;       /* texto sobre el pastel */
+    --imc-accent: #D96B43;          /* color exacto de la paleta: estrella, detalles */
+    --imc-accent-btn: #C4582F;      /* mismo tono, un poco más profundo para que el texto blanco se lea */
+    --imc-accent-soft: #fbe7df;
+    --imc-poster-ratio: 277 / 360;  /* proporción del cartel (≈ 1080 × 1404 px) */
+    --imc-download: #bb0114;        /* rojo de marca: botón Descargar */
+}
+:root[data-paleta="caribe"] {
+    --imc-bg: #FAFAFA; --imc-card: #FFFFFF;
+    --imc-text: #2C3E50; --imc-body: #46586a; --imc-muted-text: #98a5b1;
+    --imc-line: #e3e8ec; --imc-soft: #f1f4f6;
+    --imc-brand: #16A085; --imc-brand-soft: #d3f0e8; --imc-brand-ink: #0d6b58;
+    --imc-accent: #E67E22; --imc-accent-btn: #B85F14; --imc-accent-soft: #fdeedd;
+}
+:root[data-paleta="arena"] {
+    --imc-bg: #F8F5F0; --imc-card: #FFFFFF;
+    --imc-text: #333333; --imc-body: #55504a; --imc-muted-text: #a39c92;
+    --imc-line: #e8e1d6; --imc-soft: #f3eee6;
+    --imc-brand: #5B8C5A; --imc-brand-soft: #e0ecdc; --imc-brand-ink: #3b6a3a;
+    --imc-accent: #E06D53; --imc-accent-btn: #C9543A; --imc-accent-soft: #fbe6df;
+}
+
+/* ---------- Rejilla ---------- */
+.imc-grid { display: grid; gap: 24px; grid-template-columns: repeat(1, minmax(0, 1fr)); }
+@media (min-width: 560px)  { .imc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px)  { .imc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .imc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---------- Tarjeta ---------- */
+.imc-card {
+    display: flex; flex-direction: column; background: var(--imc-card);
+    border: 1px solid var(--imc-line); border-radius: 14px; overflow: hidden;
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    transition: box-shadow .2s ease, transform .2s ease;
+}
+.imc-card:hover { box-shadow: 0 14px 30px -14px rgba(31, 58, 58, .3); transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { .imc-card, .imc-card:hover { transition: none; transform: none; } }
+
+.imc-poster {
+    position: relative; display: block; width: 100%; aspect-ratio: var(--imc-poster-ratio);
+    background: var(--imc-soft); overflow: hidden; border: 0; padding: 0; cursor: zoom-in;
+}
+.imc-poster img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.imc-poster-empty {
+    width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 8px; color: var(--imc-muted-text); font-size: 13px; font-weight: 600; text-align: center; padding: 16px; cursor: default;
+}
+.imc-poster-empty .material-symbols-outlined { font-size: 42px; }
+
+.imc-body { padding: 18px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+.imc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+
+/* Etiqueta de categoría: pastel con texto oscuro (no un bloque intenso) */
+.imc-badge {
+    background: var(--imc-brand-soft); color: var(--imc-brand-ink); font-size: 10.5px; font-weight: 700; letter-spacing: .03em;
+    text-transform: uppercase; padding: 5px 10px; border-radius: 6px; line-height: 1.1; white-space: nowrap;
+    max-width: 75%; overflow: hidden; text-overflow: ellipsis;
+}
+.imc-badge.is-muted { background: var(--imc-soft); color: var(--imc-muted-text); }
+.imc-badge.is-accent { background: var(--imc-accent-soft); color: var(--imc-accent-btn); }
+
+.imc-fav {
+    width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center;
+    background: none; border: 0; cursor: pointer; color: var(--imc-accent); border-radius: 50%; flex-shrink: 0;
+}
+.imc-fav:hover { background: var(--imc-accent-soft); }
+.imc-fav .material-symbols-outlined { font-size: 24px; font-variation-settings: 'FILL' 0, 'wght' 500; }
+.imc-fav.is-on .material-symbols-outlined { font-variation-settings: 'FILL' 1, 'wght' 500; }
+
+.imc-title {
+    color: var(--imc-text); font-weight: 600; font-size: 20px; line-height: 1.3; letter-spacing: -.005em;
+    text-transform: uppercase; margin: 0 0 18px; min-height: 2.6em;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.imc-title a { color: inherit; text-decoration: none; }
+.imc-title a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--imc-brand); }
+.imc-price { margin: -8px 0 14px; font-size: 13px; color: var(--imc-body); font-weight: 500; }
+.imc-price strong { color: var(--imc-accent-btn); font-size: 15px; }
+
+/* ---------- Botones: jerarquía ----------
+   Primario (relleno de acento):   .is-navy   → Descargar / Editar
+   Secundarios (contorno):         .is-ghost y .is-red → Ver / Compartir / Borrar
+   (los nombres de clase se conservan para no tocar el HTML)             */
+.imc-actions { display: flex; gap: 5px; }
+.imc-btn {
+    flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+    height: 34px; padding: 0 6px; border-radius: 8px; font-family: inherit; font-size: 12px; font-weight: 600;
+    text-decoration: none; cursor: pointer; border: 1.5px solid transparent; white-space: nowrap; overflow: hidden;
+    transition: background .15s, border-color .15s, color .15s, filter .15s;
+}
+.imc-btn .material-symbols-outlined { font-size: 14px; flex-shrink: 0; }
+.imc-btn.is-navy { background: var(--imc-accent-btn); color: #fff; }
+.imc-btn.is-navy:hover { filter: brightness(1.08); }
+/* Descargar: rojo de la marca (mismo del logo y del menú), en todas las paletas */
+.imc-actions:not(.imc-admin-actions) .imc-btn.is-navy { background: var(--imc-download); }
+.imc-btn.is-ghost, .imc-btn.is-red { background: transparent; color: var(--imc-text); border-color: var(--imc-line); }
+.imc-btn.is-ghost:hover, .imc-btn.is-red:hover { background: var(--imc-soft); border-color: var(--imc-brand); color: var(--imc-brand-ink); }
+.imc-btn:focus-visible, .imc-fav:focus-visible, .imc-poster:focus-visible { outline: 3px solid var(--imc-brand-soft); outline-offset: 2px; }
+
+/* Documentos */
+.imc-docs { display: flex; gap: 8px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--imc-line); }
+.imc-doc {
+    flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    height: 32px; border-radius: 8px; font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap;
+    background: var(--imc-soft); color: var(--imc-muted-text);
+}
+.imc-doc .material-symbols-outlined { font-size: 15px; }
+a.imc-doc { background: var(--imc-brand-soft); color: var(--imc-brand-ink); }
+a.imc-doc:hover { filter: brightness(.96); }
+
+/* Admin */
+.imc-admin-meta { margin-top: 14px; font-size: 12px; color: var(--imc-body); line-height: 1.6; }
+.imc-admin-meta b { color: var(--imc-text); font-weight: 600; }
+.imc-admin-meta .imc-oferta { color: var(--imc-accent-btn); font-weight: 700; }
+.imc-admin-actions .imc-btn.is-red { color: #a63a2a; border-color: #ecc9c1; }
+.imc-admin-actions .imc-btn.is-red:hover { background: #fdeeea; border-color: #d98f80; color: #8c2c1e; }
+.imc-chip { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; margin-right: 4px; }
+.imc-chip.on { background: var(--imc-brand-soft); color: var(--imc-brand-ink); }
+.imc-chip.off { background: #f1e7e5; color: #8a5148; }
+.imc-chip.star { background: var(--imc-accent-soft); color: var(--imc-accent-btn); }
+
+/* ---------- Página de publicidad ---------- */
+.imc-page { background: var(--imc-bg); color: var(--imc-text); }
+.imc-section-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; margin-bottom: 26px; border-bottom: 1px solid var(--imc-line); }
+.imc-section-head::before { content: ''; width: 5px; height: 26px; border-radius: 3px; background: var(--imc-accent); flex-shrink: 0; }
+.imc-section-head h2 { margin: 0; font: 700 22px/1.2 'Montserrat', sans-serif; color: var(--imc-text); }
+
+.imc-input, .imc-select {
+    border: 1px solid var(--imc-line); border-radius: 12px; background: var(--imc-card); color: var(--imc-text);
+    padding: 10px 12px; font-size: 14px; width: 100%;
+}
+.imc-input { padding-left: 44px; }
+.imc-input:focus, .imc-select:focus { outline: none; border-color: var(--imc-brand); box-shadow: 0 0 0 3px var(--imc-brand-soft); }
+.imc-check { accent-color: var(--imc-accent-btn); width: 16px; height: 16px; }
+.imc-filter-btn { background: var(--imc-accent-btn); color: #fff; font-weight: 600; padding: 10px 28px; border-radius: 12px; white-space: nowrap; transition: filter .15s; border: 0; cursor: pointer; }
+.imc-filter-btn:hover { filter: brightness(1.08); }
+.imc-clear-btn { display: flex; align-items: center; justify-content: center; padding: 10px 20px; border-radius: 12px; border: 1px solid var(--imc-line); color: var(--imc-body); white-space: nowrap; background: var(--imc-card); }
+.imc-clear-btn:hover { background: var(--imc-soft); }
+.imc-back { display: inline-flex; align-items: center; gap: 8px; color: var(--imc-brand-ink); font-weight: 600; margin-bottom: 24px; }
+.imc-back:hover { text-decoration: underline; }
+.imc-panel { background: var(--imc-card); border: 1px solid var(--imc-line); border-radius: 16px; padding: 24px; }
+@media (min-width: 768px) { .imc-panel { padding: 32px; } }
+.imc-h1 { color: var(--imc-text); font-weight: 700; text-transform: uppercase; line-height: 1.2; }
+.imc-h2 { color: var(--imc-text); font-weight: 700; font-size: 20px; margin-bottom: 8px; }
+.imc-copy { color: var(--imc-body); line-height: 1.75; }
+.imc-dl { display: grid; gap: 20px 24px; border-top: 1px solid var(--imc-line); border-bottom: 1px solid var(--imc-line); padding: 24px 0; margin-bottom: 24px; }
+@media (min-width: 640px) { .imc-dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.imc-dt { font-size: 12px; font-weight: 600; color: var(--imc-muted-text); }
+.imc-dd { font-weight: 700; color: var(--imc-text); }
+.imc-price-old { text-decoration: line-through; color: var(--imc-muted-text); font-size: 18px; }
+.imc-price-big { font-size: 36px; font-weight: 700; color: var(--imc-accent-btn); }
+.imc-cta-call { display: inline-flex; align-items: center; gap: 12px; background: var(--imc-text); color: #fff; font-weight: 700; padding: 14px 24px; border-radius: 999px; transition: filter .15s; }
+.imc-cta-call:hover { filter: brightness(1.25); }
+.thumb-paquete { width: 56px; height: 72px; object-fit: cover; border-radius: 8px; border: 2px solid var(--imc-line); flex-shrink: 0; cursor: pointer; }
+.thumb-paquete.is-active { border-color: var(--imc-accent); }
+.imc-empty h2 { color: var(--imc-text); }
+
+/* ---------- Visor y aviso ---------- */
+.imc-lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(15, 30, 30, .9); display: none; align-items: center; justify-content: center; padding: 24px; }
+.imc-lightbox.open { display: flex; }
+.imc-lightbox img { max-width: min(92vw, 720px); max-height: 90vh; border-radius: 10px; box-shadow: 0 24px 60px rgba(0, 0, 0, .5); background: #fff; }
+.imc-lb-btn { position: absolute; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .14); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.imc-lb-btn:hover { background: rgba(255, 255, 255, .28); }
+.imc-lb-close { top: 16px; right: 16px; } .imc-lb-prev { left: 16px; } .imc-lb-next { right: 16px; }
+.imc-lb-count { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); color: #fff; font: 600 13px 'Montserrat', sans-serif; }
+.imc-toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(20px); background: var(--imc-text); color: #fff; padding: 11px 20px; border-radius: 999px; font: 600 13px 'Montserrat', sans-serif; opacity: 0; pointer-events: none; transition: all .25s; z-index: 10000; }
+.imc-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
