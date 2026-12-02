@@ -127,8 +127,8 @@
 <head>
     <?php $page_title = 'Todo Viajes - Agencia de Viajes'; include __DIR__ . '/elements/head.php'; ?>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Open+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://tu-dominio.example" crossorigin>
-    <link rel="dns-prefetch" href="https://tu-dominio.example">
+    <link rel="preconnect" href="https://reservas.todoviajes.com.mx" crossorigin>
+    <link rel="dns-prefetch" href="https://reservas.todoviajes.com.mx">
     <style>
         .carousel-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1s ease-in-out; background-size: cover; background-position: center; }
         .carousel-slide.active { opacity: 1; }
@@ -197,7 +197,7 @@
                                 id && (js.id = id);
                                 fjs.parentNode.insertBefore(js, fjs);
                             };
-                        add('https://tu-dominio.example/widget/engine?target=.buscador&lang=es', 'js-xpc-widget');
+                        add('https://reservas.todoviajes.com.mx/widget/engine?target=.buscador&lang=es', 'js-xpc-widget');
                     }(document, 'script'));
                 </script>
             </div>
@@ -634,7 +634,7 @@
                                     id && (js.id = id);
                                     fjs.parentNode.insertBefore(js, fjs);
                                 };
-                            add('https://tu-dominio.example/widget/engine?target=.buscador&lang=es', 'js-xpc-widget');
+                            add('https://reservas.todoviajes.com.mx/widget/engine?target=.buscador&lang=es', 'js-xpc-widget');
                         }(document, 'script'));
                     </script>
 

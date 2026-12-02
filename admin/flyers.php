@@ -114,7 +114,7 @@ function flyers_a_pdf(array $archivos, string $destino): array
         throw new \RuntimeException('No se pudo guardar el PDF del flyer.');
     }
 
-    return ['paginas' => $n, 'portada' => $portada];
+    return ['paginas' => $n, 'portada' => $portada, 'jpgs' => array_column($paginas, 'jpg')];
 }
 
 function flyers_contar_paginas_pdf(string $ruta): int
@@ -124,6 +124,13 @@ function flyers_contar_paginas_pdf(string $ruta): int
         return 0;
     }
     return (int)preg_match_all('/\/Type\s*\/Page(?!s)/', $data);
+}
+
+function flyers_borrar_imagenes(?string $lista): void
+{
+    foreach (array_filter(explode('|', (string)$lista)) as $rel) {
+        flyers_borrar_archivo($rel);
+    }
 }
 
 function flyers_borrar_archivo(?string $rel): void
@@ -162,6 +169,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
         $fecha_inicio = $crud->safe(trim((string)($_POST['fecha_inicio'] ?? '')));
         $fecha_fin    = $crud->safe(trim((string)($_POST['fecha_fin'] ?? '')));
         $estado       = (int)($_POST['estado'] ?? 1) === 1 ? 1 : 0;
+        $formato_pedido = ($_POST['formato'] ?? 'imagenes') === 'pdf' ? 'pdf' : 'imagenes';
 
         if ($titulo === '') {
             echo json_encode(['success' => false, 'message' => 'El título es obligatorio.']);
@@ -208,6 +216,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
         $pdf_url = null;
         $portada_url = null;
         $paginas = null;
+        $imagenes_json = null;
         $sufijo = time() . '_' . rand(1000, 9999);
 
         try {
@@ -222,6 +231,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
                     file_put_contents($dir . $nombre_portada, $r['portada']);
                     $portada_url = 'assets/upload/flyers/' . $nombre_portada;
                 }
+                $rutas_img = [];
+                foreach ($r['jpgs'] as $k => $jpg) {
+                    $nombre_img = sprintf('pagina_%s_%02d.jpg', $sufijo, $k + 1);
+                    file_put_contents($dir . $nombre_img, $jpg);
+                    $rutas_img[] = 'assets/upload/flyers/' . $nombre_img;
+                }
+                $imagenes_json = implode('|', $rutas_img);
             } elseif ($pdf_subido) {
                 $tmp = $_FILES['pdf']['tmp_name'];
                 $ext = strtolower(pathinfo($_FILES['pdf']['name'], PATHINFO_EXTENSION));
@@ -247,7 +263,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
         if ($actual && $pdf_url !== null) {
             flyers_borrar_archivo($actual['pdf_url'] ?? null);
             flyers_borrar_archivo($actual['portada_url'] ?? null);
+            flyers_borrar_imagenes($actual['imagenes'] ?? null);
         }
+
+        $tiene_imagenes = $imagenes_json !== null
+            || ($pdf_url === null && $actual && !empty($actual['imagenes']));
+        $formato = ($formato_pedido === 'imagenes' && $tiene_imagenes) ? 'imagenes' : 'pdf';
 
         if ($actual) {
             $sets = [
@@ -257,9 +278,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
                 "fecha_inicio = {$fecha_inicio_sql}",
                 "fecha_fin = {$fecha_fin_sql}",
                 "estado = '{$estado}'",
+                "formato = '{$formato}'",
             ];
             if ($pdf_url !== null) {
                 $sets[] = "pdf_url = '{$pdf_url}'";
+                $sets[] = "imagenes = " . ($imagenes_json !== null ? "'{$imagenes_json}'" : "NULL");
                 $sets[] = "portada_url = " . ($portada_url !== null ? "'{$portada_url}'" : "NULL");
                 $sets[] = "paginas = '" . (int)$paginas . "'";
             }
@@ -271,8 +294,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
 
             $portada_sql = $portada_url !== null ? "'{$portada_url}'" : "NULL";
             (new Crud())->insert("flyers")
-                ->columns("titulo", "periodo", "descripcion", "portada_url", "pdf_url", "paginas", "fecha_inicio", "fecha_fin", "estado", "orden")
-                ->values("'{$titulo}'", $periodo_sql, $descripcion_sql, $portada_sql, "'{$pdf_url}'", "'" . (int)$paginas . "'", $fecha_inicio_sql, $fecha_fin_sql, "'{$estado}'", "'{$orden}'")
+                ->columns("titulo", "periodo", "descripcion", "portada_url", "pdf_url", "formato", "imagenes", "paginas", "fecha_inicio", "fecha_fin", "estado", "orden")
+                ->values("'{$titulo}'", $periodo_sql, $descripcion_sql, $portada_sql, "'{$pdf_url}'", "'{$formato}'", $imagenes_json !== null ? "'{$imagenes_json}'" : "NULL", "'" . (int)$paginas . "'", $fecha_inicio_sql, $fecha_fin_sql, "'{$estado}'", "'{$orden}'")
                 ->execute();
         }
 
@@ -282,11 +305,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
 
     if ($action === 'eliminar_flyer') {
         $id_f = (int)($_POST['id_flyer'] ?? 0);
-        $res = $crud->select("pdf_url", "portada_url")->from("flyers")->where("id_flyer = '{$id_f}'")->execute();
+        $res = $crud->select("pdf_url", "portada_url", "imagenes")->from("flyers")->where("id_flyer = '{$id_f}'")->execute();
         $data = $crud->listar($res);
         if (!empty($data)) {
             flyers_borrar_archivo($data[0]['pdf_url'] ?? null);
             flyers_borrar_archivo($data[0]['portada_url'] ?? null);
+            flyers_borrar_imagenes($data[0]['imagenes'] ?? null);
         }
         (new Crud())->delete()->from("flyers")->where("id_flyer = '{$id_f}'")->execute();
         echo json_encode(['success' => true, 'message' => 'Flyer eliminado.']);
@@ -464,6 +488,15 @@ $csrf_token = Helper::get_csrf_token();
                             </label>
                             <div class="imc-thumbs" id="flyerThumbs"></div>
 
+                            <div class="form-group" style="margin-top:16px;">
+                                <label for="flyer_formato">Cómo se muestra en el sitio</label>
+                                <select id="flyer_formato" name="formato" class="select-field">
+                                    <option value="imagenes">Como imágenes (se ven directo en la página)</option>
+                                    <option value="pdf">Convertir a PDF automáticamente</option>
+                                </select>
+                                <small style="color: var(--text-muted); font-size: 0.8rem;">Aplica cuando subes imágenes. En ambos casos el visitante puede abrir o descargar el PDF. Un PDF subido siempre se muestra como PDF.</small>
+                            </div>
+
                             <div class="imc-or">o</div>
                             <div class="form-group">
                                 <label for="flyer_pdf">PDF ya armado</label>
@@ -556,6 +589,7 @@ $csrf_token = Helper::get_csrf_token();
                         <h3 class="imc-title" style="min-height:0;font-size:16px;margin-bottom:10px;">${esc(f.titulo)}</h3>
                         <div class="imc-admin-meta" style="margin-top:0;margin-bottom:14px;">
                             ${f.paginas > 0 ? `<div><b>Páginas:</b> ${f.paginas}</div>` : ''}
+                            <div><b>Se muestra como:</b> ${f.formato === 'imagenes' ? 'Imágenes' : 'PDF'}</div>
                             ${vigencia}
                             <div><a href="../${esc(f.pdf_url)}" target="_blank" rel="noopener" style="color:var(--imc-brand-ink);font-weight:600;">Abrir PDF</a></div>
                         </div>
@@ -701,6 +735,7 @@ $csrf_token = Helper::get_csrf_token();
             document.getElementById('flyer_fecha_inicio').value = f.fecha_inicio || '';
             document.getElementById('flyer_fecha_fin').value = f.fecha_fin || '';
             document.getElementById('flyer_estado').value = f.estado;
+            document.getElementById('flyer_formato').value = f.formato === 'imagenes' ? 'imagenes' : 'pdf';
             document.getElementById('flyerModalTitle').innerText = 'Editar Flyer';
 
             portadaActual = f.portada_url || '';

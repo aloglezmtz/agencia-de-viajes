@@ -35,6 +35,16 @@ if (!$actual && $flyers) {
     $actual = $flyers[0];
 }
 
+$imagenes_actual = [];
+$modo_imagenes = false;
+if ($actual && ($actual['formato'] ?? 'pdf') === 'imagenes') {
+    $lista = array_values(array_filter(explode('|', (string)($actual['imagenes'] ?? ''))));
+    if (count($lista) > 0) {
+        $imagenes_actual = $lista;
+        $modo_imagenes = true;
+    }
+}
+
 $slug = '';
 if ($actual) {
     $slug = trim(preg_replace('/[^a-z0-9]+/', '-', strtolower(iconv('UTF-8', 'ASCII//TRANSLIT', $actual['titulo']) ?: 'flyer')), '-');
@@ -55,74 +65,20 @@ if ($actual) {
         .fly-op small { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--imc-brand-ink); }
         .fly-op b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font: 600 14px/1.3 'Montserrat', sans-serif; }
 
-        .fly-visor { background: var(--imc-card); border: 1px solid var(--imc-line); border-radius: 20px; overflow: hidden; }
-        .fly-visor:fullscreen { border-radius: 0; display: flex; flex-direction: column; }
-        .fly-visor:fullscreen .fly-stage { max-height: none; flex: 1; }
-        .fly-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 20px; padding: 18px 22px; border-bottom: 1px solid var(--imc-line); }
-        .fly-info { min-width: 0; }
-        .fly-info h1 { margin: 8px 0 0; font: 700 22px/1.25 'Montserrat', sans-serif; color: var(--imc-text); text-transform: uppercase; }
-        .fly-info p { margin: 6px 0 0; font-size: 14px; color: var(--imc-body); }
-        .fly-tools { display: flex; flex-wrap: wrap; gap: 8px; }
-        .fly-tools .imc-btn { flex: 0 0 auto; height: 38px; padding: 0 14px; font-size: 13px; }
+        .fly-visor { max-width: 960px; margin: 0 auto; }
+        .fly-bar { text-align: center; margin-bottom: 22px; }
+        .fly-bar h1 { margin: 10px 0 0; font: 700 clamp(22px, 3.4vw, 32px)/1.2 'Montserrat', sans-serif; color: var(--imc-text); text-transform: uppercase; }
+        .fly-bar p { margin: 8px auto 0; max-width: 640px; font-size: 15px; color: var(--imc-body); }
+        .fly-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+        .fly-tools .imc-btn { flex: 0 0 auto; height: 38px; padding: 0 16px; font-size: 13px; }
         .fly-tools .imc-btn .material-symbols-outlined { font-size: 17px; }
-        .fly-tools [hidden] { display: none; }
-
-        .fly-stage { position: relative; background: #2a2626; padding: 22px 14px 30px; overflow: auto; }
-        @media (min-width: 768px) { .fly-stage { max-height: 78vh; padding: 28px 24px 36px; } }
-        .fly-hoja { width: calc(min(100%, 860px) * var(--fly-zoom, 1)); margin: 0 auto 18px; background: #fff; border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); overflow: hidden; position: relative; }
+        .fly-img { display: block; width: 100%; height: auto; margin: 0 auto 16px; }
+        .fly-hoja { width: 100%; margin: 0 auto 16px; position: relative; background: transparent; }
         .fly-hoja canvas { display: block; width: 100%; height: auto; }
         .fly-hoja:not(.is-ready)::after { content: ''; position: absolute; top: 50%; left: 50%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 3px solid #e3dede; border-top-color: var(--imc-download); border-radius: 50%; animation: fly-giro .8s linear infinite; }
         @keyframes fly-giro { to { transform: rotate(360deg); } }
-        .fly-msg { max-width: 460px; margin: 40px auto; text-align: center; color: #e9e3e3; font-size: 14px; line-height: 1.6; }
+        .fly-msg { max-width: 460px; margin: 40px auto; text-align: center; color: var(--imc-body); font-size: 14px; line-height: 1.6; }
         .fly-msg .imc-btn { display: inline-flex; flex: 0 0 auto; margin-top: 14px; padding: 0 18px; background: var(--imc-download); color: #fff; border-color: transparent; }
-
-        .fly-foot { 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            gap: 24px;               
-            padding: 14px 22px; 
-            border-top: 1px solid #e5e7eb; 
-            background: #ffffff;     
-        }
-        .fly-contador { 
-            font: 600 13px 'Montserrat', sans-serif; 
-            color: #1f2937;          
-        }
-        .fly-zoom { 
-            display: inline-flex; 
-            align-items: center; 
-            gap: 8px; 
-        }
-        .fly-zoom button { 
-            width: auto;             
-            height: 36px; 
-            padding: 0 14px;         
-            border-radius: 8px; 
-            border: 1.5px solid #dc2626; 
-            background: #ffffff;         
-            color: #dc2626;              
-            cursor: pointer; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            transition: background 0.15s, color 0.15s;
-        }
-        .fly-zoom button:hover { 
-            background: #dc2626;     
-            color: #ffffff;         
-        }
-        .fly-zoom button .material-symbols-outlined {
-            font-family: 'Montserrat', sans-serif; 
-            font-size: 13px;
-            font-weight: 600;
-        }
-        .fly-zoom span#flyZoomTxt { 
-            min-width: 48px; 
-            text-align: center; 
-            font: 700 13px 'Montserrat', sans-serif; 
-            color: #dc2626;          
-        }
         .fly-vacio { text-align: center; padding: 70px 20px; }
         .fly-vacio .material-symbols-outlined { font-size: 54px; color: var(--imc-muted-text); }
     </style>
@@ -174,11 +130,9 @@ if ($actual) {
 
         <div class="fly-visor scroll-mt-32" id="visor" data-pdf="<?php echo $h($actual['pdf_url']); ?>">
             <div class="fly-bar">
-                <div class="fly-info">
-                    <?php if (!empty($actual['periodo'])): ?><span class="imc-badge"><?php echo $h($actual['periodo']); ?></span><?php endif; ?>
-                    <h1><?php echo $h($actual['titulo']); ?></h1>
-                    <?php if (!empty($actual['descripcion'])): ?><p><?php echo $h($actual['descripcion']); ?></p><?php endif; ?>
-                </div>
+                <?php if (!empty($actual['periodo'])): ?><span class="imc-badge"><?php echo $h($actual['periodo']); ?></span><?php endif; ?>
+                <h1><?php echo $h($actual['titulo']); ?></h1>
+                <?php if (!empty($actual['descripcion'])): ?><p><?php echo $h($actual['descripcion']); ?></p><?php endif; ?>
                 <div class="fly-tools">
                     <a class="imc-btn is-ghost" href="<?php echo $h($actual['pdf_url']); ?>" target="_blank" rel="noopener">
                         <span class="material-symbols-outlined">open_in_new</span> Abrir PDF
@@ -189,45 +143,37 @@ if ($actual) {
                     <button type="button" class="imc-btn is-red" data-imc-share="./flyers?id=<?php echo (int)$actual['id_flyer']; ?>" data-imc-titulo="<?php echo $h($actual['titulo']); ?>">
                         <span class="material-symbols-outlined">share</span> Compartir
                     </button>
-                    <button type="button" class="imc-btn is-ghost" id="flyPantalla" hidden>
-                        <span class="material-symbols-outlined">fullscreen</span> Pantalla completa
-                    </button>
                 </div>
             </div>
 
-            <div class="fly-stage" id="flyStage">
+            <?php if ($modo_imagenes): ?>
+                <div id="flyImagenes">
+                    <?php foreach ($imagenes_actual as $i => $src): ?>
+                        <img class="fly-img" src="<?php echo $h($src); ?>" alt="<?php echo $h($actual['titulo'] . ' - página ' . ($i + 1)); ?>"<?php echo $i > 0 ? ' loading="lazy"' : ''; ?>>
+                    <?php endforeach; ?>
+                </div>
+            <?php else: ?>
                 <div id="flyPaginas"></div>
                 <noscript>
                     <div class="fly-msg">Activa JavaScript para ver el flyer aquí.
                         <a class="imc-btn" href="<?php echo $h($actual['pdf_url']); ?>" target="_blank" rel="noopener">Abrir PDF</a>
                     </div>
                 </noscript>
-            </div>
-
-            <div class="fly-foot">
-                <span class="fly-contador" id="flyContador">Cargando...</span>
-                <div class="fly-zoom" role="group" aria-label="Zoom">
-                    <button type="button" id="flyMenos" aria-label="Alejar"><span class="material-symbols-outlined">Reduce</span></button>
-                    <span id="flyZoomTxt">100%</span>
-                    <button type="button" id="flyMas" aria-label="Acercar"><span class="material-symbols-outlined">Aumenta</span></button>
-                </div>
-            </div>
+            <?php endif; ?>
         </div>
 
 <?php endif; ?>
     </section>
 </main>
 
-<?php if ($actual): ?>
+<?php if ($actual && !$modo_imagenes): ?>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
     var visor = document.getElementById('visor');
     var cont = document.getElementById('flyPaginas');
-    var stage = document.getElementById('flyStage');
-    var contador = document.getElementById('flyContador');
     var urlPdf = visor.getAttribute('data-pdf');
-    var ANCHO_RENDER = 1400;
+    var ANCHO_RENDER = 1600;
 
     function mensaje(texto) {
         cont.innerHTML = '';
@@ -243,7 +189,6 @@ if ($actual) {
         d.appendChild(document.createElement('br'));
         d.appendChild(a);
         cont.appendChild(d);
-        contador.textContent = '';
     }
 
     if (!window.pdfjsLib) {
@@ -253,24 +198,11 @@ if ($actual) {
     pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
     pdfjsLib.getDocument(urlPdf).promise.then(function (pdf) {
-        var total = pdf.numPages;
-        var cajas = [];
-        var visibles = {};
-
         var pintar = new IntersectionObserver(function (entradas) {
             entradas.forEach(function (e) {
                 if (e.isIntersecting) { renderizar(e.target); pintar.unobserve(e.target); }
             });
         }, { rootMargin: '900px 0px' });
-
-        var contar = new IntersectionObserver(function (entradas) {
-            entradas.forEach(function (e) { visibles[e.target.dataset.n] = e.intersectionRatio; });
-            var mejor = 1, max = -1;
-            Object.keys(visibles).forEach(function (n) {
-                if (visibles[n] > max) { max = visibles[n]; mejor = n; }
-            });
-            contador.textContent = 'Página ' + mejor + ' de ' + total;
-        }, { threshold: [0, .25, .5, .75, 1] });
 
         function renderizar(caja) {
             if (caja.dataset.listo) return;
@@ -290,7 +222,7 @@ if ($actual) {
         }
 
         var pedidas = [];
-        for (var i = 1; i <= total; i++) pedidas.push(pdf.getPage(i));
+        for (var i = 1; i <= pdf.numPages; i++) pedidas.push(pdf.getPage(i));
 
         Promise.all(pedidas).then(function (paginas) {
             cont.innerHTML = '';
@@ -301,32 +233,12 @@ if ($actual) {
                 caja.dataset.n = String(idx + 1);
                 caja.style.aspectRatio = v.width + ' / ' + v.height;
                 cont.appendChild(caja);
-                cajas.push(caja);
                 pintar.observe(caja);
-                contar.observe(caja);
             });
-            contador.textContent = 'Página 1 de ' + total;
         });
     }).catch(function () {
         mensaje('No se pudo mostrar el flyer en esta página.');
     });
-
-    var zoom = 1;
-    var txt = document.getElementById('flyZoomTxt');
-    function aplicarZoom() {
-        stage.style.setProperty('--fly-zoom', zoom);
-        txt.textContent = Math.round(zoom * 100) + '%';
-    }
-    document.getElementById('flyMas').addEventListener('click', function () { zoom = Math.min(2, +(zoom + .25).toFixed(2)); aplicarZoom(); });
-    document.getElementById('flyMenos').addEventListener('click', function () { zoom = Math.max(.5, +(zoom - .25).toFixed(2)); aplicarZoom(); });
-
-    var btnPantalla = document.getElementById('flyPantalla');
-    if (visor.requestFullscreen) {
-        btnPantalla.hidden = false;
-        btnPantalla.addEventListener('click', function () {
-            if (document.fullscreenElement) document.exitFullscreen(); else visor.requestFullscreen();
-        });
-    }
 })();
 </script>
 <?php endif; ?>
