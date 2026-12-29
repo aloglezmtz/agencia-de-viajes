@@ -1,0 +1,162 @@
+/* ============================================================
+   Revista Todo Viajes — animaciones y detalles que Tailwind
+   no cubre bien por sí solo.
+   ============================================================ */
+
+:root {
+    --rv-rojo: #bb0114;
+    --rv-fondo: #fbf9f8;
+    --rv-ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+    --rv-ease-tapa: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ---------- Portada ---------- */
+.rv-portada {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    overflow: hidden;
+    transition: transform 900ms var(--rv-ease-tapa);
+}
+.rv-portada.rv-abierta {
+    transform: translateY(-100%);
+    pointer-events: none;
+}
+.rv-portada-fondo {
+    position: absolute;
+    inset: -5%;
+    background-size: cover;
+    background-position: center;
+    animation: rvKenBurns 22s ease-in-out infinite alternate;
+}
+@keyframes rvKenBurns {
+    from { transform: scale(1); }
+    to   { transform: scale(1.12); }
+}
+.rv-portada-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10,8,8,.35) 0%, rgba(10,8,8,.55) 60%, rgba(10,8,8,.75) 100%);
+}
+
+/* ---------- Nav superior ---------- */
+#rv-nav {
+    opacity: 0;
+    transform: translateY(-12px);
+    pointer-events: none;
+    transition: opacity 500ms var(--rv-ease-out-expo), transform 500ms var(--rv-ease-out-expo);
+}
+#rv-nav.rv-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ---------- Doble página ---------- */
+.rv-libro {
+    perspective: 2000px;
+}
+.rv-pagina {
+    backface-visibility: hidden;
+    will-change: transform, opacity;
+}
+.rv-pagina-entrando {
+    animation: rvGiroEntrada 750ms var(--rv-ease-out-expo) both;
+}
+.rv-pagina-entrando-inv {
+    animation: rvGiroEntradaInv 750ms var(--rv-ease-out-expo) both;
+}
+@keyframes rvGiroEntrada {
+    from { transform: rotateY(-28deg); opacity: 0; }
+    to   { transform: rotateY(0deg); opacity: 1; }
+}
+@keyframes rvGiroEntradaInv {
+    from { transform: rotateY(28deg); opacity: 0; }
+    to   { transform: rotateY(0deg); opacity: 1; }
+}
+.rv-texto-entrando {
+    animation: rvTextoEntrada 600ms var(--rv-ease-out-expo) 150ms both;
+}
+@keyframes rvTextoEntrada {
+    from { transform: translateY(20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+}
+.rv-lomo {
+    background: linear-gradient(90deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,0) 6%, rgba(0,0,0,0) 94%, rgba(0,0,0,.18) 100%);
+    pointer-events: none;
+}
+
+/* ---------- Marcadores ---------- */
+.rv-marcador {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: var(--rv-rojo);
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 0 rgba(187,1,20,.5);
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    animation: rvPulso 1.8s ease-in-out infinite;
+}
+@keyframes rvPulso {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(187,1,20,.45); }
+    50%      { box-shadow: 0 0 0 8px rgba(187,1,20,0); }
+}
+
+/* ---------- Paneles laterales (Índice / Bitácora) ---------- */
+.rv-panel-overlay {
+    position: fixed; inset: 0; background: rgba(10,8,8,.4);
+    opacity: 0; pointer-events: none; transition: opacity 300ms ease; z-index: 110;
+}
+.rv-panel-overlay.rv-visible { opacity: 1; pointer-events: auto; }
+
+.rv-panel {
+    position: fixed; top: 0; right: 0; bottom: 0;
+    width: min(420px, 92vw);
+    background: var(--rv-fondo);
+    transform: translateX(100%);
+    transition: transform 500ms var(--rv-ease-out-expo);
+    z-index: 111;
+    overflow-y: auto;
+}
+.rv-panel.rv-visible { transform: translateX(0); }
+
+.rv-acordeon-cuerpo {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 400ms var(--rv-ease-out-expo);
+}
+.rv-acordeon-cuerpo > div { overflow: hidden; }
+.rv-acordeon.rv-abierto .rv-acordeon-cuerpo { grid-template-rows: 1fr; }
+.rv-acordeon-chevron { transition: transform 300ms ease; }
+.rv-acordeon.rv-abierto .rv-acordeon-chevron { transform: rotate(180deg); }
+
+/* ---------- Bottom sheet de marcador ---------- */
+.rv-sheet-overlay {
+    position: fixed; inset: 0; background: rgba(10,8,8,.4);
+    opacity: 0; pointer-events: none; transition: opacity 250ms ease; z-index: 120;
+}
+.rv-sheet-overlay.rv-visible { opacity: 1; pointer-events: auto; }
+.rv-sheet {
+    position: fixed; left: 50%; bottom: 0; transform: translate(-50%, 100%);
+    width: min(420px, 94vw);
+    background: #fff; border-radius: 20px 20px 0 0;
+    padding: 24px; z-index: 121;
+    transition: transform 400ms var(--rv-ease-out-expo);
+    box-shadow: 0 -10px 40px rgba(0,0,0,.15);
+}
+.rv-sheet.rv-visible { transform: translate(-50%, 0); }
+@media (min-width: 768px) {
+    .rv-sheet { bottom: 32px; border-radius: 20px; }
+}
+
+/* ---------- Utilidades ---------- */
+.rv-fade-in { animation: rvFadeIn 400ms ease both; }
+@keyframes rvFadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+    .rv-portada-fondo { animation: none; }
+    .rv-pagina-entrando, .rv-pagina-entrando-inv, .rv-texto-entrando { animation: rvFadeIn 200ms ease both; }
+    .rv-marcador { animation: none; }
+}

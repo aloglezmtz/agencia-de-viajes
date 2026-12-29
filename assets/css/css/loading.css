@@ -1,0 +1,72 @@
+/* ===========================
+   OVERLAY DE CARGA
+=========================== */
+
+.loading-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    backdrop-filter:blur(3px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:999999;
+
+    opacity:0;
+    visibility:hidden;
+    transition:.25s;
+}
+
+.loading-overlay.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.loading-box{
+    background:#fff;
+    border-radius:16px;
+    padding:35px 45px;
+    min-width:320px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:18px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.18);
+}
+
+.loading-spinner{
+
+    width:60px;
+    height:60px;
+
+    border:6px solid #e8e8e8;
+    border-top:6px solid #bb0114;
+    border-radius:50%;
+
+    animation:spin .8s linear infinite;
+
+}
+
+.loading-box p{
+
+    margin:0;
+    font-size:15px;
+    color:#444;
+    font-weight:600;
+    text-align:center;
+
+}
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}

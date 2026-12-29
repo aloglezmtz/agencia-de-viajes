@@ -1,0 +1,36 @@
+# Proteger archivos de configuraci√≥n y ocultos (.env, .htaccess, .git, etc.)
+<FilesMatch "^\.(env|htaccess|htpasswd|user\.ini|git)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order deny,allow
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+RewriteEngine On
+
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php [NC]
+RewriteRule ^ %1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# Mitigaci®Æn de seguridad PHP
+<IfModule mod_php7.c>
+    php_flag session.upload_progress.enabled Off
+    php_value post_max_size 32M
+    php_value upload_max_filesize 16M
+</IfModule>
+<IfModule mod_php.c>
+    php_flag session.upload_progress.enabled Off
+    php_value post_max_size 32M
+    php_value upload_max_filesize 16M
+</IfModule>
+
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the ‚ÄúPHP‚Äù package.
+# php -- END cPanel-generated handler, do not edit

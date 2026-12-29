@@ -1,0 +1,1071 @@
+[06-Jul-2026 15:58:44 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 15:58:50 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 15:59:00 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 15:59:06 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 15:59:43 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 16:00:03 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 16:01:28 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 16:04:10 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 16:11:52 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(112): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 22:14:19 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/revista.php:5
+Stack trace:
+#0 /home/todovia1/public_html/admin/revista.php(5): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 5
+[06-Jul-2026 22:19:35 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/revista.php on line 4
+[06-Jul-2026 22:19:57 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/revista.php on line 4
+[06-Jul-2026 22:22:28 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/revista.php on line 4
+[06-Jul-2026 22:22:29 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/revista.php on line 4
+[06-Jul-2026 22:22:31 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/revista.php on line 4
+[06-Jul-2026 22:34:56 UTC] PHP Warning:  Undefined variable $crud in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:34:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function select() on null in /home/todovia1/public_html/admin/revista.php:93
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:35:02 UTC] PHP Warning:  Undefined variable $crud in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:35:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function select() on null in /home/todovia1/public_html/admin/revista.php:93
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:41:35 UTC] PHP Warning:  Undefined variable $crud in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:41:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function select() on null in /home/todovia1/public_html/admin/revista.php:93
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:42:49 UTC] PHP Warning:  Undefined variable $crud in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:42:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function select() on null in /home/todovia1/public_html/admin/revista.php:93
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:44:43 UTC] PHP Warning:  Undefined variable $crud in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:44:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function select() on null in /home/todovia1/public_html/admin/revista.php:93
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:45:07 UTC] PHP Warning:  Undefined variable $crud in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:45:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function select() on null in /home/todovia1/public_html/admin/revista.php:93
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 93
+[06-Jul-2026 22:46:11 UTC] PHP Fatal error:  Uncaught Error: Class "crud" not found in /home/todovia1/public_html/admin/revista.php:92
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/revista.php on line 92
+[06-Jul-2026 17:32:20 America/Monterrey] PHP Warning:  Undefined variable $numero in /home/todovia1/public_html/admin/revista.php on line 88
+[06-Jul-2026 17:32:20 America/Monterrey] PHP Warning:  Undefined variable $agencia in /home/todovia1/public_html/admin/revista.php on line 90
+[06-Jul-2026 17:32:20 America/Monterrey] PHP Warning:  Undefined variable $id in /home/todovia1/public_html/admin/revista.php on line 101
+[06-Jul-2026 17:40:58 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:44:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:44:56 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:44:57 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:44:58 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:44:59 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:45:00 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:45:30 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:45:37 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:46:25 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:46:53 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:46:59 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:47:09 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:48:48 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 328
+[06-Jul-2026 17:49:40 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:49:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:50:07 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:50:12 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:50:15 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:50:17 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:50:20 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:50:22 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:51:25 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 323
+[06-Jul-2026 17:51:28 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 323
+[06-Jul-2026 17:51:40 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:51:41 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:51:43 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:51:43 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:51:47 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:51:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:51:53 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 317
+[06-Jul-2026 17:52:21 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 256
+[06-Jul-2026 17:52:22 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 256
+[06-Jul-2026 17:52:24 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 256
+[06-Jul-2026 17:52:26 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 256
+[06-Jul-2026 17:53:32 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 256
+[06-Jul-2026 17:53:52 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 257
+[06-Jul-2026 17:54:08 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 257
+[06-Jul-2026 17:54:20 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 17:54:55 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 17:55:08 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 329
+[06-Jul-2026 18:00:34 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 18:00:52 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 18:00:52 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 330
+[06-Jul-2026 18:14:32 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/revista.php(142): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[06-Jul-2026 18:15:54 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:15:54 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:19 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:19 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:30 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:30 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:46 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:46 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:46 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:58 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:58 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:58 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[06-Jul-2026 18:17:58 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 324
+[07-Jul-2026 11:41:22 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 11:41:22 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 11:41:22 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 11:41:22 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 12:52:30 America/Monterrey] PHP Warning:  Array to string conversion in /home/todovia1/public_html/admin/banners.php on line 12
+[07-Jul-2026 12:58:21 America/Monterrey] PHP Warning:  Undefined variable $ruta in /home/todovia1/public_html/admin/banners.php on line 27
+[07-Jul-2026 12:58:27 America/Monterrey] PHP Warning:  Undefined variable $ruta in /home/todovia1/public_html/admin/banners.php on line 27
+[07-Jul-2026 12:58:47 America/Monterrey] PHP Warning:  Undefined variable $ruta in /home/todovia1/public_html/admin/banners.php on line 27
+[07-Jul-2026 13:44:37 America/Monterrey] PHP Fatal error:  Uncaught Error: Cannot use object of type mysqli_result as array in /home/todovia1/public_html/admin/banners.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/banners.php on line 81
+[07-Jul-2026 13:57:41 America/Monterrey] PHP Warning:  Undefined array key 0 in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:57:41 America/Monterrey] PHP Warning:  Trying to access array offset on value of type null in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:57:47 America/Monterrey] PHP Warning:  Undefined array key 0 in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:57:47 America/Monterrey] PHP Warning:  Trying to access array offset on value of type null in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:58:00 America/Monterrey] PHP Warning:  Undefined array key 0 in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:58:00 America/Monterrey] PHP Warning:  Trying to access array offset on value of type null in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:58:33 America/Monterrey] PHP Warning:  Undefined array key 0 in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:58:33 America/Monterrey] PHP Warning:  Trying to access array offset on value of type null in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:59:07 America/Monterrey] PHP Warning:  Undefined array key 0 in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 13:59:07 America/Monterrey] PHP Warning:  Trying to access array offset on value of type null in /home/todovia1/public_html/admin/banners.php on line 138
+[07-Jul-2026 15:43:50 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 15:43:50 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 15:43:50 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 15:43:50 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 16:30:29 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 16:30:29 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 16:30:29 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 16:30:29 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:05:40 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:05:40 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:05:40 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:05:40 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:06:08 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:06:08 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:06:08 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:06:08 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:30:26 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:30:26 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:30:26 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[07-Jul-2026 17:30:26 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[08-Jul-2026 17:03:49 America/Monterrey] PHP Warning:  require_once(funciones/imagenes.php): Failed to open stream: No such file or directory in /home/todovia1/public_html/admin/paquetes.php on line 5
+[08-Jul-2026 17:03:49 America/Monterrey] PHP Fatal error:  Uncaught Error: Failed opening required 'funciones/imagenes.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/todovia1/public_html/admin/paquetes.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 5
+[08-Jul-2026 17:14:18 America/Monterrey] PHP Warning:  Undefined array key "c_id_agencia" in /home/todovia1/public_html/admin/paquetes.php on line 32
+[08-Jul-2026 17:14:18 America/Monterrey] PHP Warning:  Undefined array key "c_titulo" in /home/todovia1/public_html/admin/paquetes.php on line 33
+[08-Jul-2026 17:14:18 America/Monterrey] PHP Fatal error:  Uncaught TypeError: Crud::safe(): Argument #1 ($valor) must be of type string, null given, called in /home/todovia1/public_html/admin/paquetes.php on line 33 and defined in /home/todovia1/public_html/core/crud.inc.php:69
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(33): Crud->safe()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 69
+[08-Jul-2026 17:55:25 America/Monterrey] PHP Warning:  Undefined array key "c_id_agencia" in /home/todovia1/public_html/admin/paquetes.php on line 42
+[08-Jul-2026 17:55:25 America/Monterrey] PHP Warning:  Undefined array key "c_titulo" in /home/todovia1/public_html/admin/paquetes.php on line 43
+[08-Jul-2026 17:55:25 America/Monterrey] PHP Fatal error:  Uncaught TypeError: Crud::safe(): Argument #1 ($valor) must be of type string, null given, called in /home/todovia1/public_html/admin/paquetes.php on line 43 and defined in /home/todovia1/public_html/core/crud.inc.php:69
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(43): Crud->safe()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 69
+[09-Jul-2026 10:12:41 America/Monterrey] PHP Warning:  Undefined array key "c_id_agencia" in /home/todovia1/public_html/admin/paquetes.php on line 42
+[09-Jul-2026 10:12:41 America/Monterrey] PHP Warning:  Undefined array key "c_titulo" in /home/todovia1/public_html/admin/paquetes.php on line 43
+[09-Jul-2026 10:12:41 America/Monterrey] PHP Fatal error:  Uncaught TypeError: Crud::safe(): Argument #1 ($valor) must be of type string, null given, called in /home/todovia1/public_html/admin/paquetes.php on line 43 and defined in /home/todovia1/public_html/core/crud.inc.php:69
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(43): Crud->safe()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 69
+[09-Jul-2026 13:33:05 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(317): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 13:33:07 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(317): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 13:33:10 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(317): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 13:33:34 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(317): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 13:38:39 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(318): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 13:48:50 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(329): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 19:50:05 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:5
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(5): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 5
+[09-Jul-2026 13:53:54 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(330): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 14:02:29 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 14:03:49 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 14:03:51 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 14:06:21 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 14:06:26 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 14:06:28 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 14:06:29 America/Monterrey] PHP Fatal error:  Uncaught Exception: Nombre de tabla inválido. in /home/todovia1/public_html/core/crud.inc.php:39
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(35): Crud->from()
+#1 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 39
+[09-Jul-2026 15:48:30 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(64): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 15:52:41 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(64): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 15:53:03 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(64): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 16:01:04 America/Monterrey] PHP Warning:  Undefined property: Crud::$conexion in /home/todovia1/public_html/admin/paquetes.php on line 63
+[09-Jul-2026 16:01:04 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_error(): Argument #1 ($mysql) must be of type mysqli, null given in /home/todovia1/public_html/admin/paquetes.php:63
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(63): mysqli_error()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 63
+[09-Jul-2026 16:35:15 America/Monterrey] PHP Warning:  Undefined property: Crud::$conexion in /home/todovia1/public_html/admin/paquetes.php on line 63
+[09-Jul-2026 16:35:15 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_error(): Argument #1 ($mysql) must be of type mysqli, null given in /home/todovia1/public_html/admin/paquetes.php:63
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(63): mysqli_error()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 63
+[09-Jul-2026 16:37:28 America/Monterrey] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/todovia1/public_html/core/crud.inc.php:271
+Stack trace:
+#0 /home/todovia1/public_html/core/crud.inc.php(271): mysqli_fetch_assoc()
+#1 /home/todovia1/public_html/admin/paquetes.php(64): Crud->listar()
+#2 {main}
+  thrown in /home/todovia1/public_html/core/crud.inc.php on line 271
+[09-Jul-2026 17:29:59 America/Monterrey] ID RECIBIDO: 2
+[09-Jul-2026 17:33:16 America/Monterrey] ID RECIBIDO: 2
+[09-Jul-2026 17:33:16 America/Monterrey] UPDATE TERMINADO
+[09-Jul-2026 17:36:14 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => asdasd 2
+    [descripcion_completa] => sadasd
+    [precio] => 320.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_fin_publicacion] => 2026-07-16
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 17:41:14 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[09-Jul-2026 17:41:15 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:41:17 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 17:41:17 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 17:41:41 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_fin_publicacion] => 2026-07-16
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 17:41:41 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',fecha_inicio_publicacion='2026-07-09',fecha_fin_publicacion='2026-07-16',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 17:41:41 America/Monterrey] ERROR SQL: Unknown column 'fecha_fin_publicacion' in 'SET'
+[09-Jul-2026 17:41:43 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:48:44 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[09-Jul-2026 17:48:44 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:48:49 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 17:48:49 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 17:49:12 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 17:49:12 America/Monterrey] PHP Warning:  Undefined array key "fecha_fin_publicacion" in /home/todovia1/public_html/admin/paquetes.php on line 161
+[09-Jul-2026 17:49:12 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_fin_publicacion=NULL,fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 17:49:12 America/Monterrey] ERROR SQL: Unknown column 'fecha_fin_publicacion' in 'SET'
+[09-Jul-2026 17:49:14 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:52:57 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[09-Jul-2026 17:52:57 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:52:58 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 17:52:58 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 17:53:17 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 17:53:17 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 17:53:18 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:55:22 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 17:55:22 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 17:55:25 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_imagen='2'
+[09-Jul-2026 17:55:25 America/Monterrey] SQL EJECUTADO: DELETE  FROM paquetes_imagenes WHERE id_imagen='2'
+[09-Jul-2026 17:55:25 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:55:36 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 17:55:36 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 17:55:37 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:55:39 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 17:55:39 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 17:55:55 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 17:55:55 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 17:55:57 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 17:56:25 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 17:56:25 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 18:02:22 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[09-Jul-2026 18:02:22 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 18:02:25 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 18:02:25 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 18:02:38 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_fin_publicacion] => 2026-07-09
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 18:02:38 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_fin_publicacion='2026-07-09',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 18:02:40 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 18:04:41 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[09-Jul-2026 18:04:41 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 18:04:42 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 18:04:42 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 18:04:50 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_fin_publicacion] => 2026-07-16
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-18
+)
+
+[09-Jul-2026 18:04:50 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_fin_publicacion='2026-07-16',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-18'  WHERE id_paquete='2'
+[09-Jul-2026 18:04:51 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 18:04:59 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 18:04:59 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 18:05:12 America/Monterrey] Array
+(
+    [id_agencia] => 1
+    [titulo] => paquete 31
+    [descripcion_corta] => Es una prueba piloto
+    [descripcion_completa] => sadasd
+    [precio] => 310.00
+    [precio_oferta] => 300.00
+    [duracion_dias] => 0
+    [duracion_noches] => 0
+    [destacado] => 0
+    [estatus] => 1
+    [fecha_inicio_publicacion] => 2026-07-09
+    [fecha_fin_publicacion] => 2026-07-16
+    [fecha_inicio_vigencia] => 2026-07-01
+    [fecha_fin_vigencia] => 2026-07-30
+)
+
+[09-Jul-2026 18:05:12 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_fin_publicacion='2026-07-16',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-30'  WHERE id_paquete='2'
+[09-Jul-2026 18:05:14 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 18:08:11 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[09-Jul-2026 18:08:11 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[09-Jul-2026 18:08:13 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[09-Jul-2026 18:08:13 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[09-Jul-2026 18:08:22 America/Monterrey] SQL EJECUTADO: UPDATE paquetes  SET id_agencia='1',titulo='paquete 31',descripcion_corta='Es una prueba piloto',descripcion_completa='sadasd',precio='310.00',precio_oferta='300.00',destacado='0',estatus='1',duracion_dias='0',duracion_noches='0',fecha_inicio_publicacion='2026-07-09',fecha_fin_publicacion='2026-07-15',fecha_inicio_vigencia='2026-07-01',fecha_fin_vigencia='2026-07-30'  WHERE id_paquete='2'
+[09-Jul-2026 18:08:23 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[10-Jul-2026 09:54:51 America/Monterrey] SQL EJECUTADO: SELECT *  FROM usuarios WHERE correo = 'alogoraglezmtz@gmail.com'
+[10-Jul-2026 09:54:51 America/Monterrey] SQL EJECUTADO: INSERT INTO registro_de_accesos ( id_usuario,ip,navegador,so )  VALUES ( '2','148.244.185.118','Chrome','Windows 10' )
+[10-Jul-2026 09:54:51 America/Monterrey] SQL EJECUTADO: SELECT COUNT(id_usuario) as total  FROM usuarios
+[10-Jul-2026 09:54:53 America/Monterrey] SQL EJECUTADO: SELECT id_agencia,nombre_comercial  FROM agencias WHERE estado = 1 ORDER BY nombre_comercial ASC 
+[10-Jul-2026 09:54:53 America/Monterrey] SQL EJECUTADO: SELECT 
+                    paquetes.*,
+                    agencias.nombre_comercial,
+                    (
+                        SELECT imagen_url
+                        FROM paquetes_imagenes
+                        WHERE paquetes_imagenes.id_paquete = paquetes.id_paquete
+                        LIMIT 1
+                    ) AS imagen_preview
+                  FROM paquetes LEFT JOIN agencias ON agencias.id_agencia = paquetes.id_agencia ORDER BY paquetes.created_at DESC 
+[10-Jul-2026 10:17:37 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[10-Jul-2026 10:17:37 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[10-Jul-2026 10:17:53 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes WHERE id_paquete='2'
+[10-Jul-2026 10:17:53 America/Monterrey] SQL EJECUTADO: SELECT *  FROM paquetes_imagenes WHERE id_paquete='2'
+[14-Jul-2026 20:37:07 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 20:37:11 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 20:37:48 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 14:38:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:38:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:38:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:38:49 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 20:38:54 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 14:39:41 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:39:41 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:39:41 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:39:41 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 20:39:46 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 20:40:18 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 20:40:39 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 20:40:42 UTC] PHP Fatal error:  Uncaught TypeError: ini_set(): Argument #2 ($value) must be of type string, int given in /home/todovia1/public_html/admin/paquetes.php:6
+Stack trace:
+#0 /home/todovia1/public_html/admin/paquetes.php(6): ini_set()
+#1 {main}
+  thrown in /home/todovia1/public_html/admin/paquetes.php on line 6
+[14-Jul-2026 14:44:42 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:42 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:42 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:42 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:44 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:44 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:44 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 14:44:44 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[14-Jul-2026 21:03:08 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/paquetes.php on line 7
+[14-Jul-2026 21:03:12 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/paquetes.php on line 7
+[14-Jul-2026 21:03:15 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/paquetes.php on line 7
+[14-Jul-2026 21:17:48 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/paquetes.php on line 7
+[14-Jul-2026 21:33:47 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/paquetes.php on line 7
+[20-Jul-2026 15:27:03 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[20-Jul-2026 15:27:03 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[20-Jul-2026 15:27:03 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[20-Jul-2026 15:27:03 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 10:07:37 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 10:07:37 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 10:07:37 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 10:07:37 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 12:19:39 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 12:19:39 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 12:19:39 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[21-Jul-2026 12:19:39 America/Monterrey] PHP Warning:  Undefined array key "id_pagina" in /home/todovia1/public_html/admin/revista.php on line 332
+[24-Jul-2026 16:46:15 America/Monterrey] guardar_paquete: Error SQL: Column 'id_categoria' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,NULL,'Colombia ','Enamórate de Colombia /Salida: 28 de noviembre de 2026','Descubre la magia de Colombia en un recorrido de 8 días y 7 noches visitando tres de sus destinos más emblemáticos: Bogotá, Medellín y Cartagena. Disfruta de historia, cultura, paisajes inolvidables y el encanto del Caribe colombiano con vuelos desde Guadalajara.','Enamorate de Colombia\r\nSalida:\r\n28 noviembre – 5 diciembre 2026\r\nSitios a visitar\r\n\r\n● Medellín\r\n● Cartagena\r\n● Bogotá\r\n\r\nITINERARIO:\r\n\r\nDIA 28 NOV: GDL – BOGOTÁ\r\nSalida desde el Aeropuerto Internacional de Guadalajara para tomar su vuelo hacia el Aeropuerto\r\nInternacional de Bogotá (BOG), y traslado al hotel elegido. Tarde libre.\r\nDIA 29 NOV: BOGOTÁ – MEDELLÍN\r\nDesayuno. Traslado al aeropuerto Internacional de Bogotá (BOG) para tomar vuelo a Medellín.\r\nRecepción en aeropuerto José María Córdova (MDE) y traslado al hotel elegido. Tarde libre.\r\nDIA 30 NOV: MEDELLÍN\r\nFull Day en Medellín con metro y Metrocable + Comuna 13 Privado\r\nDesayuno. 10 horas, Salida en la mañana con dirección al barrio San Javier, perteneciente a la Comuna\r\n13, un espacio renovado por sus jóvenes habitantes que han cambiado la violencia por el arte. Los\r\ngrafitis allí pintados expresan la cultura Hip Hop que se vive día a día. Se realiza un recorrido histórico\r\nque muestra la transformación que ha tenido este sector, se visitan las primeras escaleras eléctricas de\r\ncarácter público y gratuito en el país. Durante todo el recorrido se comparte con un guía local que\r\nexplica los significados de los grafitis, algunos pintados por artistas locales independientes y otros por\r\nartistas internacionales. Atrévete además a probar las famosas ¨cremas¨, helados artesanales en palito\r\ncon sabores exóticos como maracuyá, mango verde con sal y limón y muchos más.\r\nParada para tomar el almuerzo, aquí tendrás la posibilidad de probar la famosa bandeja paisa, uno de los\r\nplatos más icónicos de la gastronomía colombiana y una verdadera experiencia culinaria que refleja la\r\nriqueza y tradición de su cultura. Si visitas Antioquia o Medellín, probar una bandeja paisa es un\r\nimperdible. En la tarde, recorrido panorámico de ciudad y visita al sistema de transporte masivo Metro y\r\nMetrocable. Parada en la Plaza Botero donde se encuentran las 23 esculturas monumentales donadas\r\npor el maestro a su ciudad natal, seguida por una parada en el Pueblito Paisa, Lugar que combina tres de\r\nlos elementos más representativos de la tradición antioqueña que se refleja en las artesanías,\r\ngastronomía y arquitectura del lugar, complementados con la vista majestuosa de\r\nMedellín y las montañas que la rodean. Retorno al hotel.\r\nIncluye: Transporte, guía, hidratación, tiquete de metro, helado artesanal, almuerzo con plato fuerte,\r\nbebida no alcohólica y tarjeta de asistencia médica.\r\nRecomendaciones: Vestir ropa y zapatos cómodos, cambiar dinero a pesos colombianos en bajas\r\ndenominaciones para compra de snacks o souvenirs\r\nDIA 01 DIC: MEDELLÍN – CARTAGENA\r\nDesayuno. Traslado al aeropuerto José María Córdova (MDE) para tomar vuelo a Cartagena. Recepción\r\nen aeropuerto Rafael Núñez (CTG) y traslado al hotel elegido. Tarde libre\r\nDIA 02 DIC: CARTAGENA\r\nTour de ciudad + Castillo de San Felipe privado\r\nDesayuno. 3-4 horas. Descubre lo mejor de Cartagena de Indias en un recorrido privado y panorámico en\r\nvehículo climatizado. El tour inicia con un recorrido por Bocagrande, Castillogrande y la Bahía de\r\nCartagena, pasando por el Centro de Convenciones, el Muelle de los Pegasos, la Torre del Reloj, la Calle\r\ndel Arsenal y el monumento a La India Catalina. Se realiza una parada en el Monumento a los Zapatos\r\nViejos para fotografías y se visita el imponente Castillo de San Felipe (incluye entrada). Posteriormente,\r\ndisfrutarás de una caminata corta por el centro histórico hasta el Parque Bolívar, finalizando con una\r\nvisita a una joyería especializada en esmeraldas de la más alta pureza, orgullo colombiano. Ideal para\r\nquienes desean vivir la historia, cultura y encanto de Cartagena en poco tiempo y con toda la\r\ncomodidad.\r\nRecomendaciones: Usar zapatos cómodos para caminar. Llevar ropa fresca y ligera. Utilizar bloqueador\r\nsolar y sombrero o gorra. Mantenerse hidratado durante el recorrido.\r\nIncluye: Transporte privado en vehículo con aire acondicionado. Guía acompañante. Entrada al Castillo\r\nde San Felipe. Hidratación. Tarjeta de asistencia médica\r\nNotas operacionales: Opera todos los días entre las 09:00 a.m. y las 2:00 p.m. Retorno al hotel incluido.\r\nAplica tarifa diferencial para pasajeros alojados en Mamonal, Barú, Islas del Rosario u otras zonas no\r\nespecificadas. Actividad privada, sujeta a disponibilidad.\r\nDIA 03 DIC: CARTAGENA\r\nRecorrido Nocturno en Chiva Compartido\r\n2 horas. Se realiza en chiva típica de escalera (bus autóctono sin aire acondicionado), alrededor de la\r\nciudad moderna, inicio el recorrido por Bocagrande, Centro Histórico, parada en castillo de San Felipe\r\ndonde se desembarca por un espacio de 40 minutos y continuar recorrido por las Botas viejas, Crespo y\r\nposteriormente se continua a una discoteca de la ciudad donde pueden quedarse a seguir disfrutando\r\nde la noche, regresar al sector turístico de Bocagrande o regresar al punto de partida. Incluye: transporte\r\ntípico, guía animador, música crossover, tarjeta de asistencia médica. Se recomienda usar zapatos\r\ncómodos y llevar la mejor actitud rumbera. No recomendado para pasajeros de tercera edad o con\r\nlimitaciones de movilidad.\r\nTour inicia entre las 20:00, recogiendo pasajeros en Centro Camellón de los Mártires 19:00, Av San\r\nMartín Semáforo Hotel Decamerón 19:15, McDonald’s 19:20, Frente a la Riviera 19:25, Juan Valdez\r\n19:30, Hotel Almirante 19:35, Nao 19:40, Parque Flanagan 19:50, Intriga Tropical luego del hotel Hilton\r\n20:00. Finaliza el tour a las 22:00 en los puntos de recogida.\r\nDIA 04 DIC: CARTAGENA - BOGOTÁ\r\nDesayuno. Asistencia en el hotel y traslado al aeropuerto Rafael Núñez (CTG) para tomar vuelo a la\r\nciudad de Bogotá. Recepción en el aeropuerto El Dorado (BOG) y traslado al hotel seleccionado.\r\nTour de Ciudad por Bogotá + Monserrate + Entrada a 2 Museos (Privado)\r\nDesayuno. 6 horas. Explora lo mejor de la capital en este tour de Bogotá, donde historia, arte y\r\nespiritualidad se encuentran. Iniciaremos el recorrido en el corazón histórico de la ciudad, caminando\r\npor la majestuosa Plaza de Bolívar y las calles adoquinadas de La Candelaria, rodeadas de casas\r\ncoloniales que narran siglos de historia. Durante el trayecto conocerás monumentos icónicos como:\r\nEl Capitolio Nacional, sede del Congreso. La Casa de los Comuneros, símbolo de las luchas\r\nindependentistas. La Casa de Nariño, actual residencia presidencial y centro del poder ejecutivo.\r\nLa experiencia continúa en el Museo del Oro, hogar de más de 34.000 piezas de orfebrería prehispánica\r\nque revelan la riqueza cultural de las antiguas civilizaciones de Colombia. Luego visitaremos el Museo\r\nBotero, donde podrás admirar las obras más representativas del maestro Fernando Botero y de grandes\r\nartistas internacionales.\r\nComo cierre perfecto, subiremos al Cerro Monserrate en teleférico o funicular. Desde lo alto, a más de\r\n3.000 metros sobre el nivel del mar, contemplarás las mejores vistas panorámicas de Bogotá y visitarás el\r\nSantuario del Señor Caído, uno de los sitios más venerados y visitados por locales y viajeros.\r\nRecomendaciones: Usar ropa y calzado cómodos. Llevar bloqueador solar, gorra o sombrero.\r\nMantenerse hidratado durante el recorrido. Portar cámara fotográfica o celular para registrar los\r\natractivos. Tener en cuenta los horarios de los museos antes de reservar.\r\nIncluye: Entrada al Museo del Oro. Entrada al Museo Botero. Ascenso a Monserrate (teleférico o\r\nfunicular). Guía profesional. Transporte privado. Hidratación. Tarjeta de asistencia médica.\r\nDIA 05 DIC: BOGOTÁ – GDL\r\nDesayuno. Traslado al aeropuerto El Dorado (BOG), para tomar vuelo a su próximo destino.\r\nCosto desde por persona:\r\n● $43,829.00 MXN / SGL\r\n● $32,989.00 MXN / DBL\r\n● $30,729.00 MXN/ TPL\r\nHorario\r\nRUTA HORARIO\r\nGDL - BOG 06:00-12:07\r\nBOG - GDL 13:07 -17:19\r\nIncluye\r\n● Vuelo Redondo de GDL – BOG – GDL\r\n● Maleta documentada 25 kg\r\n● Vuelos Internos\r\n● Traslados Aeropuerto José María Córdova– Hotel – Aeropuerto José María Córdova en Medellín.\r\n● 2 noches de alojamiento en Medellín con desayuno.\r\n● Full Day en Medellín con metro y Metrocable + Comuna 13 Privado\r\n● Traslados Aeropuerto Rafael Núñez– Hotel – Rafael Núñez en Cartagena.\r\n● 3 noches de alojamiento en Cartagena con desayuno.\r\n● Tour de ciudad + Castillo de San Felipe\r\n● Recorrido Nocturno en Chiva Compartido\r\n● Traslados Aeropuerto El Dorado – Hotel – Aeropuerto El Dorado en Bogotá:\r\n● 2 noches de alojamiento en Bogotá con desayuno.\r\n● Lo mejor de Bogotá, Monserrate, 2 museos y Centro Histórico Privado\r\nCategoría Hotel Pais Ciudad\r\nTurista Hotel Diez Colombia Medellín\r\nTurista Hotel Dann Colombia Cartagena\r\nTurista Hotel Bogotá Plaza Colombia Bogotá\r\n● Guía Acompañante en los recorridos\r\n● Tarjeta de asistencia para los tours\r\n● Asistencia al viajero\r\n','Las tarifas publicadas corresponden al precio por persona en paquete, cotizadas en moneda nacional y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso.\r\n\r\nEl paquete no incluye: vuelos internos, tours opcionales, tasas hoteleras, cuotas de servicio, propinas, seguro de viaje, gastos personales ni cualquier otro concepto no especificado en el apartado \"Incluye\".\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.\r\n\r\n\r\n● Servicios, excursiones y/o comidas no especificadas.\r\n● Gastos personales\r\n● Propinas para mucamas, botones, meseros, guías y/o choferes.','36299','32989','0','1','2027-07-24','2026-11-20','2026-07-22','2027-10-30','2026-11-28','8','7' )
+[24-Jul-2026 17:07:40 America/Monterrey] guardar_paquete: Error SQL: Column 'id_categoria' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,NULL,'Colombia ','Enamórate de Colombia Salida: 28 de noviembre de 2026','Descubre la magia de Colombia en un recorrido de 8 días y 7 noches visitando tres de sus destinos más emblemáticos: Bogotá, Medellín y Cartagena. Disfruta de historia, cultura, paisajes inolvidables y el encanto del Caribe colombiano con vuelos desde Guadalajara.','Enamorate de Colombia\r\nSalida:\r\n28 noviembre – 5 diciembre 2026\r\nSitios a visitar\r\n\r\n● Medellín\r\n● Cartagena\r\n● Bogotá\r\n\r\nITINERARIO:\r\n\r\nDIA 28 NOV: GDL – BOGOTÁ\r\nSalida desde el Aeropuerto Internacional de Guadalajara para tomar su vuelo hacia el Aeropuerto\r\nInternacional de Bogotá (BOG), y traslado al hotel elegido. Tarde libre.\r\nDIA 29 NOV: BOGOTÁ – MEDELLÍN\r\nDesayuno. Traslado al aeropuerto Internacional de Bogotá (BOG) para tomar vuelo a Medellín.\r\nRecepción en aeropuerto José María Córdova (MDE) y traslado al hotel elegido. Tarde libre.\r\nDIA 30 NOV: MEDELLÍN\r\nFull Day en Medellín con metro y Metrocable + Comuna 13 Privado\r\nDesayuno. 10 horas, Salida en la mañana con dirección al barrio San Javier, perteneciente a la Comuna\r\n13, un espacio renovado por sus jóvenes habitantes que han cambiado la violencia por el arte. Los\r\ngrafitis allí pintados expresan la cultura Hip Hop que se vive día a día. Se realiza un recorrido histórico\r\nque muestra la transformación que ha tenido este sector, se visitan las primeras escaleras eléctricas de\r\ncarácter público y gratuito en el país. Durante todo el recorrido se comparte con un guía local que\r\nexplica los significados de los grafitis, algunos pintados por artistas locales independientes y otros por\r\nartistas internacionales. Atrévete además a probar las famosas ¨cremas¨, helados artesanales en palito\r\ncon sabores exóticos como maracuyá, mango verde con sal y limón y muchos más.\r\nParada para tomar el almuerzo, aquí tendrás la posibilidad de probar la famosa bandeja paisa, uno de los\r\nplatos más icónicos de la gastronomía colombiana y una verdadera experiencia culinaria que refleja la\r\nriqueza y tradición de su cultura. Si visitas Antioquia o Medellín, probar una bandeja paisa es un\r\nimperdible. En la tarde, recorrido panorámico de ciudad y visita al sistema de transporte masivo Metro y\r\nMetrocable. Parada en la Plaza Botero donde se encuentran las 23 esculturas monumentales donadas\r\npor el maestro a su ciudad natal, seguida por una parada en el Pueblito Paisa, Lugar que combina tres de\r\nlos elementos más representativos de la tradición antioqueña que se refleja en las artesanías,\r\ngastronomía y arquitectura del lugar, complementados con la vista majestuosa de\r\nMedellín y las montañas que la rodean. Retorno al hotel.\r\nIncluye: Transporte, guía, hidratación, tiquete de metro, helado artesanal, almuerzo con plato fuerte,\r\nbebida no alcohólica y tarjeta de asistencia médica.\r\nRecomendaciones: Vestir ropa y zapatos cómodos, cambiar dinero a pesos colombianos en bajas\r\ndenominaciones para compra de snacks o souvenirs\r\nDIA 01 DIC: MEDELLÍN – CARTAGENA\r\nDesayuno. Traslado al aeropuerto José María Córdova (MDE) para tomar vuelo a Cartagena. Recepción\r\nen aeropuerto Rafael Núñez (CTG) y traslado al hotel elegido. Tarde libre\r\nDIA 02 DIC: CARTAGENA\r\nTour de ciudad + Castillo de San Felipe privado\r\nDesayuno. 3-4 horas. Descubre lo mejor de Cartagena de Indias en un recorrido privado y panorámico en\r\nvehículo climatizado. El tour inicia con un recorrido por Bocagrande, Castillogrande y la Bahía de\r\nCartagena, pasando por el Centro de Convenciones, el Muelle de los Pegasos, la Torre del Reloj, la Calle\r\ndel Arsenal y el monumento a La India Catalina. Se realiza una parada en el Monumento a los Zapatos\r\nViejos para fotografías y se visita el imponente Castillo de San Felipe (incluye entrada). Posteriormente,\r\ndisfrutarás de una caminata corta por el centro histórico hasta el Parque Bolívar, finalizando con una\r\nvisita a una joyería especializada en esmeraldas de la más alta pureza, orgullo colombiano. Ideal para\r\nquienes desean vivir la historia, cultura y encanto de Cartagena en poco tiempo y con toda la\r\ncomodidad.\r\nRecomendaciones: Usar zapatos cómodos para caminar. Llevar ropa fresca y ligera. Utilizar bloqueador\r\nsolar y sombrero o gorra. Mantenerse hidratado durante el recorrido.\r\nIncluye: Transporte privado en vehículo con aire acondicionado. Guía acompañante. Entrada al Castillo\r\nde San Felipe. Hidratación. Tarjeta de asistencia médica\r\nNotas operacionales: Opera todos los días entre las 09:00 a.m. y las 2:00 p.m. Retorno al hotel incluido.\r\nAplica tarifa diferencial para pasajeros alojados en Mamonal, Barú, Islas del Rosario u otras zonas no\r\nespecificadas. Actividad privada, sujeta a disponibilidad.\r\nDIA 03 DIC: CARTAGENA\r\nRecorrido Nocturno en Chiva Compartido\r\n2 horas. Se realiza en chiva típica de escalera (bus autóctono sin aire acondicionado), alrededor de la\r\nciudad moderna, inicio el recorrido por Bocagrande, Centro Histórico, parada en castillo de San Felipe\r\ndonde se desembarca por un espacio de 40 minutos y continuar recorrido por las Botas viejas, Crespo y\r\nposteriormente se continua a una discoteca de la ciudad donde pueden quedarse a seguir disfrutando\r\nde la noche, regresar al sector turístico de Bocagrande o regresar al punto de partida. Incluye: transporte\r\ntípico, guía animador, música crossover, tarjeta de asistencia médica. Se recomienda usar zapatos\r\ncómodos y llevar la mejor actitud rumbera. No recomendado para pasajeros de tercera edad o con\r\nlimitaciones de movilidad.\r\nTour inicia entre las 20:00, recogiendo pasajeros en Centro Camellón de los Mártires 19:00, Av San\r\nMartín Semáforo Hotel Decamerón 19:15, McDonald’s 19:20, Frente a la Riviera 19:25, Juan Valdez\r\n19:30, Hotel Almirante 19:35, Nao 19:40, Parque Flanagan 19:50, Intriga Tropical luego del hotel Hilton\r\n20:00. Finaliza el tour a las 22:00 en los puntos de recogida.\r\nDIA 04 DIC: CARTAGENA - BOGOTÁ\r\nDesayuno. Asistencia en el hotel y traslado al aeropuerto Rafael Núñez (CTG) para tomar vuelo a la\r\nciudad de Bogotá. Recepción en el aeropuerto El Dorado (BOG) y traslado al hotel seleccionado.\r\nTour de Ciudad por Bogotá + Monserrate + Entrada a 2 Museos (Privado)\r\nDesayuno. 6 horas. Explora lo mejor de la capital en este tour de Bogotá, donde historia, arte y\r\nespiritualidad se encuentran. Iniciaremos el recorrido en el corazón histórico de la ciudad, caminando\r\npor la majestuosa Plaza de Bolívar y las calles adoquinadas de La Candelaria, rodeadas de casas\r\ncoloniales que narran siglos de historia. Durante el trayecto conocerás monumentos icónicos como:\r\nEl Capitolio Nacional, sede del Congreso. La Casa de los Comuneros, símbolo de las luchas\r\nindependentistas. La Casa de Nariño, actual residencia presidencial y centro del poder ejecutivo.\r\nLa experiencia continúa en el Museo del Oro, hogar de más de 34.000 piezas de orfebrería prehispánica\r\nque revelan la riqueza cultural de las antiguas civilizaciones de Colombia. Luego visitaremos el Museo\r\nBotero, donde podrás admirar las obras más representativas del maestro Fernando Botero y de grandes\r\nartistas internacionales.\r\nComo cierre perfecto, subiremos al Cerro Monserrate en teleférico o funicular. Desde lo alto, a más de\r\n3.000 metros sobre el nivel del mar, contemplarás las mejores vistas panorámicas de Bogotá y visitarás el\r\nSantuario del Señor Caído, uno de los sitios más venerados y visitados por locales y viajeros.\r\nRecomendaciones: Usar ropa y calzado cómodos. Llevar bloqueador solar, gorra o sombrero.\r\nMantenerse hidratado durante el recorrido. Portar cámara fotográfica o celular para registrar los\r\natractivos. Tener en cuenta los horarios de los museos antes de reservar.\r\nIncluye: Entrada al Museo del Oro. Entrada al Museo Botero. Ascenso a Monserrate (teleférico o\r\nfunicular). Guía profesional. Transporte privado. Hidratación. Tarjeta de asistencia médica.\r\nDIA 05 DIC: BOGOTÁ – GDL\r\nDesayuno. Traslado al aeropuerto El Dorado (BOG), para tomar vuelo a su próximo destino.\r\nCosto desde por persona:\r\n● $43,829.00 MXN / SGL\r\n● $32,989.00 MXN / DBL\r\n● $30,729.00 MXN/ TPL\r\nHorario\r\nRUTA HORARIO\r\nGDL - BOG 06:00-12:07\r\nBOG - GDL 13:07 -17:19\r\nIncluye\r\n● Vuelo Redondo de GDL – BOG – GDL\r\n● Maleta documentada 25 kg\r\n● Vuelos Internos\r\n● Traslados Aeropuerto José María Córdova– Hotel – Aeropuerto José María Córdova en Medellín.\r\n● 2 noches de alojamiento en Medellín con desayuno.\r\n● Full Day en Medellín con metro y Metrocable + Comuna 13 Privado\r\n● Traslados Aeropuerto Rafael Núñez– Hotel – Rafael Núñez en Cartagena.\r\n● 3 noches de alojamiento en Cartagena con desayuno.\r\n● Tour de ciudad + Castillo de San Felipe\r\n● Recorrido Nocturno en Chiva Compartido\r\n● Traslados Aeropuerto El Dorado – Hotel – Aeropuerto El Dorado en Bogotá:\r\n● 2 noches de alojamiento en Bogotá con desayuno.\r\n● Lo mejor de Bogotá, Monserrate, 2 museos y Centro Histórico Privado\r\nCategoría Hotel Pais Ciudad\r\nTurista Hotel Diez Colombia Medellín\r\nTurista Hotel Dann Colombia Cartagena\r\nTurista Hotel Bogotá Plaza Colombia Bogotá\r\n● Guía Acompañante en los recorridos\r\n● Tarjeta de asistencia para los tours\r\n● Asistencia al viajero\r\n','Las tarifas publicadas corresponden al precio por persona en paquete, cotizadas en moneda nacional y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso.\r\n\r\nEl paquete no incluye: vuelos internos, tours opcionales, tasas hoteleras, cuotas de servicio, propinas, seguro de viaje, gastos personales ni cualquier otro concepto no especificado en el apartado \"Incluye\".\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.\r\n\r\n\r\n● Servicios, excursiones y/o comidas no especificadas.\r\n● Gastos personales\r\n● Propinas para mucamas, botones, meseros, guías y/o choferes.','36299','32989','0','1','2027-07-24','2026-11-20','2026-07-22','2027-10-30','2026-11-28','8','7' )
+[24-Jul-2026 17:17:43 America/Monterrey] guardar_paquete: Error SQL: Column 'id_categoria' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,NULL,'Colombia ','Enamórate de Colombia Salida: 28 de noviembre de 2026','Descubre la magia de Colombia en un recorrido de 8 días y 7 noches visitando tres de sus destinos más emblemáticos: Bogotá, Medellín y Cartagena. Disfruta de historia, cultura, paisajes inolvidables y el encanto del Caribe colombiano con vuelos desde Guadalajara.','Enamorate de Colombia\r\nSalida:\r\n28 noviembre – 5 diciembre 2026\r\nSitios a visitar\r\n\r\n● Medellín\r\n● Cartagena\r\n● Bogotá\r\n\r\nITINERARIO:\r\n\r\nDIA 28 NOV: GDL – BOGOTÁ\r\nSalida desde el Aeropuerto Internacional de Guadalajara para tomar su vuelo hacia el Aeropuerto\r\nInternacional de Bogotá (BOG), y traslado al hotel elegido. Tarde libre.\r\nDIA 29 NOV: BOGOTÁ – MEDELLÍN\r\nDesayuno. Traslado al aeropuerto Internacional de Bogotá (BOG) para tomar vuelo a Medellín.\r\nRecepción en aeropuerto José María Córdova (MDE) y traslado al hotel elegido. Tarde libre.\r\nDIA 30 NOV: MEDELLÍN\r\nFull Day en Medellín con metro y Metrocable + Comuna 13 Privado\r\nDesayuno. 10 horas, Salida en la mañana con dirección al barrio San Javier, perteneciente a la Comuna\r\n13, un espacio renovado por sus jóvenes habitantes que han cambiado la violencia por el arte. Los\r\ngrafitis allí pintados expresan la cultura Hip Hop que se vive día a día. Se realiza un recorrido histórico\r\nque muestra la transformación que ha tenido este sector, se visitan las primeras escaleras eléctricas de\r\ncarácter público y gratuito en el país. Durante todo el recorrido se comparte con un guía local que\r\nexplica los significados de los grafitis, algunos pintados por artistas locales independientes y otros por\r\nartistas internacionales. Atrévete además a probar las famosas ¨cremas¨, helados artesanales en palito\r\ncon sabores exóticos como maracuyá, mango verde con sal y limón y muchos más.\r\nParada para tomar el almuerzo, aquí tendrás la posibilidad de probar la famosa bandeja paisa, uno de los\r\nplatos más icónicos de la gastronomía colombiana y una verdadera experiencia culinaria que refleja la\r\nriqueza y tradición de su cultura. Si visitas Antioquia o Medellín, probar una bandeja paisa es un\r\nimperdible. En la tarde, recorrido panorámico de ciudad y visita al sistema de transporte masivo Metro y\r\nMetrocable. Parada en la Plaza Botero donde se encuentran las 23 esculturas monumentales donadas\r\npor el maestro a su ciudad natal, seguida por una parada en el Pueblito Paisa, Lugar que combina tres de\r\nlos elementos más representativos de la tradición antioqueña que se refleja en las artesanías,\r\ngastronomía y arquitectura del lugar, complementados con la vista majestuosa de\r\nMedellín y las montañas que la rodean. Retorno al hotel.\r\nIncluye: Transporte, guía, hidratación, tiquete de metro, helado artesanal, almuerzo con plato fuerte,\r\nbebida no alcohólica y tarjeta de asistencia médica.\r\nRecomendaciones: Vestir ropa y zapatos cómodos, cambiar dinero a pesos colombianos en bajas\r\ndenominaciones para compra de snacks o souvenirs\r\nDIA 01 DIC: MEDELLÍN – CARTAGENA\r\nDesayuno. Traslado al aeropuerto José María Córdova (MDE) para tomar vuelo a Cartagena. Recepción\r\nen aeropuerto Rafael Núñez (CTG) y traslado al hotel elegido. Tarde libre\r\nDIA 02 DIC: CARTAGENA\r\nTour de ciudad + Castillo de San Felipe privado\r\nDesayuno. 3-4 horas. Descubre lo mejor de Cartagena de Indias en un recorrido privado y panorámico en\r\nvehículo climatizado. El tour inicia con un recorrido por Bocagrande, Castillogrande y la Bahía de\r\nCartagena, pasando por el Centro de Convenciones, el Muelle de los Pegasos, la Torre del Reloj, la Calle\r\ndel Arsenal y el monumento a La India Catalina. Se realiza una parada en el Monumento a los Zapatos\r\nViejos para fotografías y se visita el imponente Castillo de San Felipe (incluye entrada). Posteriormente,\r\ndisfrutarás de una caminata corta por el centro histórico hasta el Parque Bolívar, finalizando con una\r\nvisita a una joyería especializada en esmeraldas de la más alta pureza, orgullo colombiano. Ideal para\r\nquienes desean vivir la historia, cultura y encanto de Cartagena en poco tiempo y con toda la\r\ncomodidad.\r\nRecomendaciones: Usar zapatos cómodos para caminar. Llevar ropa fresca y ligera. Utilizar bloqueador\r\nsolar y sombrero o gorra. Mantenerse hidratado durante el recorrido.\r\nIncluye: Transporte privado en vehículo con aire acondicionado. Guía acompañante. Entrada al Castillo\r\nde San Felipe. Hidratación. Tarjeta de asistencia médica\r\nNotas operacionales: Opera todos los días entre las 09:00 a.m. y las 2:00 p.m. Retorno al hotel incluido.\r\nAplica tarifa diferencial para pasajeros alojados en Mamonal, Barú, Islas del Rosario u otras zonas no\r\nespecificadas. Actividad privada, sujeta a disponibilidad.\r\nDIA 03 DIC: CARTAGENA\r\nRecorrido Nocturno en Chiva Compartido\r\n2 horas. Se realiza en chiva típica de escalera (bus autóctono sin aire acondicionado), alrededor de la\r\nciudad moderna, inicio el recorrido por Bocagrande, Centro Histórico, parada en castillo de San Felipe\r\ndonde se desembarca por un espacio de 40 minutos y continuar recorrido por las Botas viejas, Crespo y\r\nposteriormente se continua a una discoteca de la ciudad donde pueden quedarse a seguir disfrutando\r\nde la noche, regresar al sector turístico de Bocagrande o regresar al punto de partida. Incluye: transporte\r\ntípico, guía animador, música crossover, tarjeta de asistencia médica. Se recomienda usar zapatos\r\ncómodos y llevar la mejor actitud rumbera. No recomendado para pasajeros de tercera edad o con\r\nlimitaciones de movilidad.\r\nTour inicia entre las 20:00, recogiendo pasajeros en Centro Camellón de los Mártires 19:00, Av San\r\nMartín Semáforo Hotel Decamerón 19:15, McDonald’s 19:20, Frente a la Riviera 19:25, Juan Valdez\r\n19:30, Hotel Almirante 19:35, Nao 19:40, Parque Flanagan 19:50, Intriga Tropical luego del hotel Hilton\r\n20:00. Finaliza el tour a las 22:00 en los puntos de recogida.\r\nDIA 04 DIC: CARTAGENA - BOGOTÁ\r\nDesayuno. Asistencia en el hotel y traslado al aeropuerto Rafael Núñez (CTG) para tomar vuelo a la\r\nciudad de Bogotá. Recepción en el aeropuerto El Dorado (BOG) y traslado al hotel seleccionado.\r\nTour de Ciudad por Bogotá + Monserrate + Entrada a 2 Museos (Privado)\r\nDesayuno. 6 horas. Explora lo mejor de la capital en este tour de Bogotá, donde historia, arte y\r\nespiritualidad se encuentran. Iniciaremos el recorrido en el corazón histórico de la ciudad, caminando\r\npor la majestuosa Plaza de Bolívar y las calles adoquinadas de La Candelaria, rodeadas de casas\r\ncoloniales que narran siglos de historia. Durante el trayecto conocerás monumentos icónicos como:\r\nEl Capitolio Nacional, sede del Congreso. La Casa de los Comuneros, símbolo de las luchas\r\nindependentistas. La Casa de Nariño, actual residencia presidencial y centro del poder ejecutivo.\r\nLa experiencia continúa en el Museo del Oro, hogar de más de 34.000 piezas de orfebrería prehispánica\r\nque revelan la riqueza cultural de las antiguas civilizaciones de Colombia. Luego visitaremos el Museo\r\nBotero, donde podrás admirar las obras más representativas del maestro Fernando Botero y de grandes\r\nartistas internacionales.\r\nComo cierre perfecto, subiremos al Cerro Monserrate en teleférico o funicular. Desde lo alto, a más de\r\n3.000 metros sobre el nivel del mar, contemplarás las mejores vistas panorámicas de Bogotá y visitarás el\r\nSantuario del Señor Caído, uno de los sitios más venerados y visitados por locales y viajeros.\r\nRecomendaciones: Usar ropa y calzado cómodos. Llevar bloqueador solar, gorra o sombrero.\r\nMantenerse hidratado durante el recorrido. Portar cámara fotográfica o celular para registrar los\r\natractivos. Tener en cuenta los horarios de los museos antes de reservar.\r\nIncluye: Entrada al Museo del Oro. Entrada al Museo Botero. Ascenso a Monserrate (teleférico o\r\nfunicular). Guía profesional. Transporte privado. Hidratación. Tarjeta de asistencia médica.\r\nDIA 05 DIC: BOGOTÁ – GDL\r\nDesayuno. Traslado al aeropuerto El Dorado (BOG), para tomar vuelo a su próximo destino.\r\nCosto desde por persona:\r\n● $43,829.00 MXN / SGL\r\n● $32,989.00 MXN / DBL\r\n● $30,729.00 MXN/ TPL\r\nHorario\r\nRUTA HORARIO\r\nGDL - BOG 06:00-12:07\r\nBOG - GDL 13:07 -17:19\r\nIncluye\r\n● Vuelo Redondo de GDL – BOG – GDL\r\n● Maleta documentada 25 kg\r\n● Vuelos Internos\r\n● Traslados Aeropuerto José María Córdova– Hotel – Aeropuerto José María Córdova en Medellín.\r\n● 2 noches de alojamiento en Medellín con desayuno.\r\n● Full Day en Medellín con metro y Metrocable + Comuna 13 Privado\r\n● Traslados Aeropuerto Rafael Núñez– Hotel – Rafael Núñez en Cartagena.\r\n● 3 noches de alojamiento en Cartagena con desayuno.\r\n● Tour de ciudad + Castillo de San Felipe\r\n● Recorrido Nocturno en Chiva Compartido\r\n● Traslados Aeropuerto El Dorado – Hotel – Aeropuerto El Dorado en Bogotá:\r\n● 2 noches de alojamiento en Bogotá con desayuno.\r\n● Lo mejor de Bogotá, Monserrate, 2 museos y Centro Histórico Privado\r\nCategoría Hotel Pais Ciudad\r\nTurista Hotel Diez Colombia Medellín\r\nTurista Hotel Dann Colombia Cartagena\r\nTurista Hotel Bogotá Plaza Colombia Bogotá\r\n● Guía Acompañante en los recorridos\r\n● Tarjeta de asistencia para los tours\r\n● Asistencia al viajero\r\n','Las tarifas publicadas corresponden al precio por persona en paquete, cotizadas en moneda nacional y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso.\r\n\r\nEl paquete no incluye: vuelos internos, tours opcionales, tasas hoteleras, cuotas de servicio, propinas, seguro de viaje, gastos personales ni cualquier otro concepto no especificado en el apartado \"Incluye\".\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.\r\n\r\n\r\n● Servicios, excursiones y/o comidas no especificadas.\r\n● Gastos personales\r\n● Propinas para mucamas, botones, meseros, guías y/o choferes.','36299','32989','0','1','2027-07-24','2026-11-20','2026-07-22','2027-10-30','2026-11-28','8','7' )
+[28-Jul-2026 13:57:09 America/Monterrey] guardar_pagina: Error SQL: Unknown column 'imagen' in 'INSERT INTO' | Consulta: INSERT INTO revista_paginas ( id_revista,imagen,numero_pagina )  VALUES ( '1','assets/upload/revista/paginas/1785268629_5866_0.png','1' )
+[28-Jul-2026 14:10:27 America/Monterrey] guardar_pagina: Error SQL: Unknown column 'imagen' in 'INSERT INTO' | Consulta: INSERT INTO revista_paginas ( id_revista,imagen,numero_pagina )  VALUES ( '1','assets/upload/revista/paginas/1785269427_5212_0.png','1' )
+[28-Jul-2026 16:58:10 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '0' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'AGOSTO','1','0','agosto','assets/upload/revista/1785279490_3367.jpeg','.',NULL,'publicada','2026-07-28T16:57','1' )
+[28-Jul-2026 16:58:45 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'AGOSTO','1','1','.','assets/upload/revista/1785279525_9434.jpeg','..',NULL,'publicada','2026-07-28T16:57','1' )
+[28-Jul-2026 17:02:50 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '0' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'AGOSTO','1','0','N/A','assets/upload/revista/1785279770_1087.jpeg',NULL,NULL,'publicada','2026-07-28T17:02','1' )
+[28-Jul-2026 17:03:17 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'AGOSTO','1','1','agosto','assets/upload/revista/1785279797_3551.jpeg',NULL,'.','publicada','2026-07-28T17:02','1' )
+[28-Jul-2026 17:03:34 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'AGOSTO','1','1','agosto','assets/upload/revista/1785279814_8927.jpeg',NULL,'.','publicada','2026-07-28T17:02','0' )
+[28-Jul-2026 17:04:00 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'a','1','1','a','assets/upload/revista/1785279840_6114.jpeg',NULL,'.','publicada','2026-07-28T17:02','0' )
+[28-Jul-2026 17:08:19 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'a','1','1','a','assets/upload/revista/1785280099_8996.jpeg','.','.','publicada','2026-07-28T17:02','0' )
+[28-Jul-2026 17:08:25 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'a','1','1','a','assets/upload/revista/1785280105_1125.jpeg','.','.','publicada','2026-07-28T17:02','1' )
+[28-Jul-2026 17:57:46 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'a','1','1','a','assets/upload/revista/1785283065_3854.jpeg','.','.','publicada','2026-07-28T17:02','1' )
+[29-Jul-2026 11:17:18 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry 'xdxd' for key 'uq_revista_ediciones_slug' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'xdddddddd','1','1','xdxd','assets/upload/revista/1785345438_5785.png','Edicion Luna de Miel','xdxd','publicada','2026-07-29T11:16','1' )
+[29-Jul-2026 11:18:12 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '0' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'xdd','1','0','xd','assets/upload/revista/1785345492_9265.png','zd','111','publicada','2026-07-29T11:17','0' )
+[29-Jul-2026 13:11:00 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'uno','1','1','uno','assets/upload/revista/1785352260_1162.jpeg','uno','uno','publicada','2026-07-29T13:10','1' )
+[29-Jul-2026 15:54:29 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry 'paquete-3' for key 'uq_revista_ediciones_slug' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'paquete 3','2','1','paquete-3','assets/upload/revista/1785362069_8453.png','hola','xdxd','publicada','2026-07-29T15:54','0' )
+[29-Jul-2026 17:07:28 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( '2','2','1','2','assets/upload/revista/1785366448_6165.jpeg','dos',NULL,'publicada','2026-07-29T17:06','2' )
+[29-Jul-2026 17:07:46 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( '2','2','1','2','assets/upload/revista/1785366466_5960.jpeg','dos','.','publicada','2026-07-29T17:06','2' )
+[29-Jul-2026 17:08:16 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( '2','2','1','2','assets/upload/revista/1785366496_4143.jpeg','2','.','publicada','2026-07-29T17:06','2' )
+[30-Jul-2026 10:30:19 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_slug' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( '1','1','1','1','assets/upload/revista/1785429019_7551.png','uno','xd','publicada','2026-07-30T10:29','0' )
+[30-Jul-2026 10:41:05 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: UPDATE revista_ediciones  SET titulo='xd', volumen='1', numero_edicion='1', slug='2', tagline='uno', resumen='xdxd', estatus='publicada', fecha_publicacion='2026-07-30T10:37', orden='0'  WHERE id_edicion='41'
+[30-Jul-2026 10:41:16 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: UPDATE revista_ediciones  SET titulo='xd', volumen='1', numero_edicion='1', slug='xd', tagline='uno', resumen='xdxd', estatus='publicada', fecha_publicacion='2026-07-30T10:37', orden='0'  WHERE id_edicion='41'
+[30-Jul-2026 10:41:45 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: UPDATE revista_ediciones  SET titulo='xd', volumen='1', numero_edicion='1', slug='2', tagline='dos', resumen='xdxd', estatus='publicada', fecha_publicacion='2026-07-30T10:37', orden='0'  WHERE id_edicion='41'
+[30-Jul-2026 10:42:21 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '0' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'hola','1','0','hola','assets/upload/revista/1785429741_3502.png',NULL,'xdxd','publicada','2026-07-30T10:42','0' )
+[30-Jul-2026 10:42:32 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '0' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'hola','2','0','hola','assets/upload/revista/1785429752_1760.png',NULL,'xdxd','publicada','2026-07-30T10:42','0' )
+[30-Jul-2026 10:42:43 America/Monterrey] guardar_edicion: Error SQL: Duplicate entry '1' for key 'uq_revista_ediciones_numero' | Consulta: INSERT INTO revista_ediciones ( titulo,volumen,numero_edicion,slug,portada_imagen,tagline,resumen,estatus,fecha_publicacion,orden )  VALUES ( 'hola','2','1','hola','assets/upload/revista/1785429763_2868.png',NULL,'xdxd','publicada','2026-07-30T10:42','1' )
+[25-Sep-2026 16:47:14 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:47:14 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:47:26 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:47:31 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:48:00 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:48:35 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:52:04 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:53:54 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 16:54:56 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 17:04:50 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 17:06:45 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 17:09:00 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 17:09:21 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 17:09:31 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 148
+[25-Sep-2026 23:20:11 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:12 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:12 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:12 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:59 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:59 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:59 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:20:59 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:21:19 UTC] PHP Warning:  Undefined variable $csrf_token in /home/todovia1/public_html/admin/admin_blog.php on line 375
+[25-Sep-2026 23:23:19 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/admin_blog.php on line 9
+[25-Sep-2026 23:24:24 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/admin_blog.php on line 9
+[26-Sep-2026 00:00:34 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/todovia1/public_html/admin/admin_blog.php on line 9
+[25-Sep-2026 18:04:01 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 149
+[25-Sep-2026 18:07:07 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 149
+[25-Sep-2026 18:14:35 America/Monterrey] PHP Warning:  require_once(/home/todovia1/public_html/admin/../classes/RevistaRepo.php): Failed to open stream: No such file or directory in /home/todovia1/public_html/admin/admin_blog.php on line 149
+[25-Sep-2026 18:14:35 America/Monterrey] PHP Fatal error:  Uncaught Error: Failed opening required '/home/todovia1/public_html/admin/../classes/RevistaRepo.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/todovia1/public_html/admin/admin_blog.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 149
+[25-Sep-2026 18:14:48 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:73
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 73
+[25-Sep-2026 18:14:52 America/Monterrey] PHP Fatal error:  Uncaught Error: Class "RevistaRepo" not found in /home/todovia1/public_html/admin/admin_blog.php:73
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 73
+[25-Sep-2026 18:16:05 America/Monterrey] PHP Warning:  require_once(/home/todovia1/public_html/admin/../classes/RevistaRepo.php): Failed to open stream: No such file or directory in /home/todovia1/public_html/admin/admin_blog.php on line 6
+[25-Sep-2026 18:16:05 America/Monterrey] PHP Fatal error:  Uncaught Error: Failed opening required '/home/todovia1/public_html/admin/../classes/RevistaRepo.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/todovia1/public_html/admin/admin_blog.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 6
+[25-Sep-2026 18:16:26 America/Monterrey] PHP Warning:  require_once(/home/todovia1/public_html/admin/../classes/RevistaRepo.php): Failed to open stream: No such file or directory in /home/todovia1/public_html/admin/admin_blog.php on line 6
+[25-Sep-2026 18:16:26 America/Monterrey] PHP Fatal error:  Uncaught Error: Failed opening required '/home/todovia1/public_html/admin/../classes/RevistaRepo.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/todovia1/public_html/admin/admin_blog.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 6
+[25-Sep-2026 18:16:34 America/Monterrey] PHP Warning:  require_once(/home/todovia1/public_html/admin/../classes/RevistaRepo.php): Failed to open stream: No such file or directory in /home/todovia1/public_html/admin/admin_blog.php on line 6
+[25-Sep-2026 18:16:34 America/Monterrey] PHP Fatal error:  Uncaught Error: Failed opening required '/home/todovia1/public_html/admin/../classes/RevistaRepo.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/todovia1/public_html/admin/admin_blog.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/todovia1/public_html/admin/admin_blog.php on line 6
+[25-Sep-2026 18:18:15 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(151): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[25-Sep-2026 18:19:02 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(151): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 12:49:28 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 12:49:31 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 12:49:33 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 12:49:34 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 12:49:47 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 13:01:30 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 13:02:58 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 13:03:03 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(74): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[26-Sep-2026 13:03:24 America/Monterrey] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/todovia1/public_html/core/RevistaRepo.php:41
+Stack trace:
+#0 /home/todovia1/public_html/core/RevistaRepo.php(50): RevistaRepo->query()
+#1 /home/todovia1/public_html/core/RevistaRepo.php(104): RevistaRepo->queryOne()
+#2 /home/todovia1/public_html/core/RevistaRepo.php(88): RevistaRepo->slugExiste()
+#3 /home/todovia1/public_html/admin/admin_blog.php(151): RevistaRepo->generarSlug()
+#4 {main}
+  thrown in /home/todovia1/public_html/core/RevistaRepo.php on line 41
+[30-Sep-2026 12:58:13 America/Monterrey] PHP Warning:  Constant dominio already defined in /home/todovia1/public_html/elements/head.php on line 26
+[05-Oct-2026 11:33:00 America/Monterrey] guardar_paquete: Cada flyer debe pesar máximo 10 MB.
+[05-Oct-2026 11:34:23 America/Monterrey] guardar_paquete: Cada flyer debe pesar máximo 10 MB.
+[05-Oct-2026 12:12:36 America/Monterrey] guardar_paquete: Error SQL: Column 'id_categoria' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,NULL,'Punta de mita','Grand Palladium - Punta de mita','Escápate a Grand Palladium Vallarta Resort & Spa en Punta de Mita y disfruta 4 días de descanso con plan Todo Incluido, playa, albercas y todo listo para desconectarte.','Disfruta una escapada a Punta de Mita hospedándote en Grand Palladium Vallarta Resort & Spa, ideal para relajarte, disfrutar del mar y olvidarte de las preocupaciones durante unos días.\r\nViaja del 22 al 25 de octubre y vive 4 días y 3 noches con plan Todo Incluido, saliendo desde Guadalajara.\r\n\r\n● Salida desde Guadalajara\r\n● 22 al 25 de octubre\r\n● 4 días / 3 noches\r\n● Grand Palladium Vallarta Resort & Spa\r\n● Plan Todo Incluido\r\n● Hospedaje\r\n● Alimentos y bebidas de acuerdo con el plan contratado\r\n● Acceso a instalaciones y servicios incluidos por el hotel  \r\n\r\nUna opción ideal para quienes buscan una escapada corta de playa, descanso y comodidad en uno de los destinos más atractivos de la costa de Nayarit.\r\n\r\nViajar es Sentir.','● Servicios no especificados como incluidos en el paquete.\r\n● Gastos personales.\r\n● Propinas.\r\n● Actividades, alimentos o bebidas con costo adicional dentro del hotel.\r\n● Servicios adicionales contratados directamente en destino.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','9699','8068','1','1','1','2026-09-01','2026-10-20','2026-09-01','2026-10-20','2026-10-22','4','2' )
+[05-Oct-2026 12:13:33 America/Monterrey] guardar_paquete: Error SQL: Column 'id_categoria' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,NULL,'Punta de mita','Grand Palladium - Punta de mita','Escápate a Grand Palladium Vallarta Resort & Spa en Punta de Mita y disfruta 4 días de descanso con plan Todo Incluido, playa, albercas y todo listo para desconectarte.','Disfruta una escapada a Punta de Mita hospedándote en Grand Palladium Vallarta Resort & Spa, ideal para relajarte, disfrutar del mar y olvidarte de las preocupaciones durante unos días.\r\nViaja del 22 al 25 de octubre y vive 4 días y 3 noches con plan Todo Incluido, saliendo desde Guadalajara.\r\n\r\n● Salida desde Guadalajara\r\n● 22 al 25 de octubre\r\n● 4 días / 3 noches\r\n● Grand Palladium Vallarta Resort & Spa\r\n● Plan Todo Incluido\r\n● Hospedaje\r\n● Alimentos y bebidas de acuerdo con el plan contratado\r\n● Acceso a instalaciones y servicios incluidos por el hotel  \r\n\r\nUna opción ideal para quienes buscan una escapada corta de playa, descanso y comodidad en uno de los destinos más atractivos de la costa de Nayarit.\r\n\r\nViajar es Sentir.','● Servicios no especificados como incluidos en el paquete.\r\n● Gastos personales.\r\n● Propinas.\r\n● Actividades, alimentos o bebidas con costo adicional dentro del hotel.\r\n● Servicios adicionales contratados directamente en destino.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','9699','8068','1','1','1','2026-09-01','2026-10-20','2026-09-01','2026-10-20','2026-10-22','4','2' )
+[05-Oct-2026 12:33:31 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','Europa','Corazón de europa','Descubre algunos de los destinos más emblemáticos de Europa en una sola ruta. Recorre París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo durante 9 días y 7 noches, con visitas panorámicas, traslados y acompañamiento en español.','Vive Corazón de Europa Especial, una ruta ideal para conocer diferentes culturas, ciudades y paisajes europeos en un solo viaje.\r\n\r\nDurante 9 días y 7 noches, viajarás por Francia, Bélgica, Países Bajos, Alemania y Luxemburgo, recorriendo ciudades como París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo.\r\n\r\nEn París disfrutarás de un recorrido panorámico por algunos de sus lugares más representativos, como Campos Elíseos, Plaza de la Concordia, Arco del Triunfo, Louvre, Los Inválidos, Campo de Marte y Torre Eiffel. La ruta continúa por Bélgica y Países Bajos, con tiempo libre y visitas panorámicas, antes de recorrer Alemania y Luxemburgo para regresar finalmente a París.\r\n\r\n● Salidas en enero, febrero y marzo de 2027\r\n● 9 días / 7 noches\r\n● Salida desde Ciudad de México\r\n● París · Brujas · Bruselas · Róterdam · La Haya · Ámsterdam · Colonia · Frankfurt · Luxemburgo\r\n● Vuelo redondo México – París – México en clase turista\r\n● 7 noches de alojamiento\r\n● Régimen alimenticio de acuerdo con el itinerario\r\n● Visitas según itinerario\r\n● Guía profesional de habla hispana\r\n● Traslados indicados\r\n● Transporte en autocar turístico\r\n● Desde $1,298 USD por persona en ocupación doble\r\n● Impuestos aéreos: $899 USD por persona\r\n\r\nUna opción ideal para quienes quieren conocer varias ciudades europeas en pocos días con una ruta organizada y acompañamiento durante el recorrido.\r\n\r\nViajar es Sentir.','Las tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. Los hoteles indicados son de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Alimentos no especificados y gastos de índole personal.\r\n● Ningún servicio no especificado en el itinerario.\r\n● Excursiones mencionadas como opcionales.\r\n● Impuestos aéreos por persona.\r\n● 45 EUR por persona correspondientes a propinas para choferes y tasas municipales, a pagar en destino.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1298',NULL,'0','0','1','2026-10-01','2026-10-31','2026-10-01','2026-10-31',NULL,'9','7' )
+[05-Oct-2026 12:34:27 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','Europa','Corazón de europa','Descubre algunos de los destinos más emblemáticos de Europa en una sola ruta. Recorre París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo durante 9 días y 7 noches, con visitas panorámicas, traslados y acompañamiento en español.','Vive Corazón de Europa Especial, una ruta ideal para conocer diferentes culturas, ciudades y paisajes europeos en un solo viaje.\r\n\r\nDurante 9 días y 7 noches, viajarás por Francia, Bélgica, Países Bajos, Alemania y Luxemburgo, recorriendo ciudades como París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo.\r\n\r\nEn París disfrutarás de un recorrido panorámico por algunos de sus lugares más representativos, como Campos Elíseos, Plaza de la Concordia, Arco del Triunfo, Louvre, Los Inválidos, Campo de Marte y Torre Eiffel. La ruta continúa por Bélgica y Países Bajos, con tiempo libre y visitas panorámicas, antes de recorrer Alemania y Luxemburgo para regresar finalmente a París.\r\n\r\n● Salidas en enero, febrero y marzo de 2027\r\n● 9 días / 7 noches\r\n● Salida desde Ciudad de México\r\n● París · Brujas · Bruselas · Róterdam · La Haya · Ámsterdam · Colonia · Frankfurt · Luxemburgo\r\n● Vuelo redondo México – París – México en clase turista\r\n● 7 noches de alojamiento\r\n● Régimen alimenticio de acuerdo con el itinerario\r\n● Visitas según itinerario\r\n● Guía profesional de habla hispana\r\n● Traslados indicados\r\n● Transporte en autocar turístico\r\n● Desde $1,298 USD por persona en ocupación doble\r\n● Impuestos aéreos: $899 USD por persona\r\n\r\nUna opción ideal para quienes quieren conocer varias ciudades europeas en pocos días con una ruta organizada y acompañamiento durante el recorrido.\r\n\r\nViajar es Sentir.','Las tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. Los hoteles indicados son de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Alimentos no especificados y gastos de índole personal.\r\n● Ningún servicio no especificado en el itinerario.\r\n● Excursiones mencionadas como opcionales.\r\n● Impuestos aéreos por persona.\r\n● 45 EUR por persona correspondientes a propinas para choferes y tasas municipales, a pagar en destino.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1298.00',NULL,'0','0','0','2026-10-01','2026-10-31','2026-10-01','2026-10-31',NULL,'9','7' )
+[05-Oct-2026 12:35:13 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','Europa','Corazón de europa','Descubre algunos de los destinos más emblemáticos de Europa en una sola ruta. Recorre París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo durante 9 días y 7 noches, con visitas panorámicas, traslados y acompañamiento en español.','Vive Corazón de Europa Especial, una ruta ideal para conocer diferentes culturas, ciudades y paisajes europeos en un solo viaje.\r\n\r\nDurante 9 días y 7 noches, viajarás por Francia, Bélgica, Países Bajos, Alemania y Luxemburgo, recorriendo ciudades como París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo.\r\n\r\nEn París disfrutarás de un recorrido panorámico por algunos de sus lugares más representativos, como Campos Elíseos, Plaza de la Concordia, Arco del Triunfo, Louvre, Los Inválidos, Campo de Marte y Torre Eiffel. La ruta continúa por Bélgica y Países Bajos, con tiempo libre y visitas panorámicas, antes de recorrer Alemania y Luxemburgo para regresar finalmente a París.\r\n\r\n● Salidas en enero, febrero y marzo de 2027\r\n● 9 días / 7 noches\r\n● Salida desde Ciudad de México\r\n● París · Brujas · Bruselas · Róterdam · La Haya · Ámsterdam · Colonia · Frankfurt · Luxemburgo\r\n● Vuelo redondo México – París – México en clase turista\r\n● 7 noches de alojamiento\r\n● Régimen alimenticio de acuerdo con el itinerario\r\n● Visitas según itinerario\r\n● Guía profesional de habla hispana\r\n● Traslados indicados\r\n● Transporte en autocar turístico\r\n● Desde $1,298 USD por persona en ocupación doble\r\n● Impuestos aéreos: $899 USD por persona\r\n\r\nUna opción ideal para quienes quieren conocer varias ciudades europeas en pocos días con una ruta organizada y acompañamiento durante el recorrido.\r\n\r\nViajar es Sentir.','Las tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. Los hoteles indicados son de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Alimentos no especificados y gastos de índole personal.\r\n● Ningún servicio no especificado en el itinerario.\r\n● Excursiones mencionadas como opcionales.\r\n● Impuestos aéreos por persona.\r\n● 45 EUR por persona correspondientes a propinas para choferes y tasas municipales, a pagar en destino.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1298.00',NULL,'0','0','1','2026-10-01','2026-10-31','2026-10-01','2026-10-31',NULL,'9','7' )
+[05-Oct-2026 12:36:22 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','Europa','Corazón de europa','Descubre algunos de los destinos más emblemáticos de Europa en una sola ruta. Recorre París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo durante 9 días y 7 noches, con visitas panorámicas, traslados y acompañamiento en español.','Vive Corazón de Europa Especial, una ruta ideal para conocer diferentes culturas, ciudades y paisajes europeos en un solo viaje.\r\n\r\nDurante 9 días y 7 noches, viajarás por Francia, Bélgica, Países Bajos, Alemania y Luxemburgo, recorriendo ciudades como París, Brujas, Bruselas, Róterdam, La Haya, Ámsterdam, Colonia, Frankfurt y Luxemburgo.\r\n\r\nEn París disfrutarás de un recorrido panorámico por algunos de sus lugares más representativos, como Campos Elíseos, Plaza de la Concordia, Arco del Triunfo, Louvre, Los Inválidos, Campo de Marte y Torre Eiffel. La ruta continúa por Bélgica y Países Bajos, con tiempo libre y visitas panorámicas, antes de recorrer Alemania y Luxemburgo para regresar finalmente a París.\r\n\r\n● Salidas en enero, febrero y marzo de 2027\r\n● 9 días / 7 noches\r\n● Salida desde Ciudad de México\r\n● París · Brujas · Bruselas · Róterdam · La Haya · Ámsterdam · Colonia · Frankfurt · Luxemburgo\r\n● Vuelo redondo México – París – México en clase turista\r\n● 7 noches de alojamiento\r\n● Régimen alimenticio de acuerdo con el itinerario\r\n● Visitas según itinerario\r\n● Guía profesional de habla hispana\r\n● Traslados indicados\r\n● Transporte en autocar turístico\r\n● Desde $1,298 USD por persona en ocupación doble\r\n● Impuestos aéreos: $899 USD por persona\r\n\r\nUna opción ideal para quienes quieren conocer varias ciudades europeas en pocos días con una ruta organizada y acompañamiento durante el recorrido.\r\n\r\nViajar es Sentir.','Las tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. Los hoteles indicados son de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Alimentos no especificados y gastos de índole personal.\r\n● Ningún servicio no especificado en el itinerario.\r\n● Excursiones mencionadas como opcionales.\r\n● Impuestos aéreos por persona.\r\n● 45 EUR por persona correspondientes a propinas para choferes y tasas municipales, a pagar en destino.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1298',NULL,'0','0','1','2026-10-01','2026-10-31','2026-10-01','2026-10-31',NULL,'9','7' )
+[05-Oct-2026 12:44:39 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','NEW YORK','New york - año nuevo','Recibe el Año Nuevo en Nueva York y vive una experiencia inolvidable en una de las ciudades más icónicas del mundo. Disfruta 5 días y 4 noches en Manhattan, con vuelo, hospedaje, traslados y tour por los principales atractivos de la ciudad.','Vive Año Nuevo en Nueva York y celebra una de las fechas más especiales del año rodeado de luces, energía y algunos de los lugares más famosos de Manhattan.\r\n\r\nDurante 5 días y 4 noches, podrás disfrutar de la ciudad, vivir el ambiente de fin de año y recorrer diferentes zonas de Nueva York. El itinerario contempla alojamiento en The New Yorker, traslados de llegada y salida, además de un Tour Alto y Bajo de Manhattan de 4 horas.     ITINERARIO NY AÑO NUEVO\r\n\r\nDurante el recorrido conocerás sitios como Central Park, Lincoln Center, Strawberry Fields, Harlem, Rockefeller Center, Madison Square, Empire State, Greenwich Village, Soho, Chinatown, Little Italy, Wall Street, Memorial 9/11, Oculus, Battery Park y la zona de la Estatua de la Libertad.\r\n\r\n● Viaje del 30 de diciembre de 2026 al 3 de enero de 2027\r\n● 5 días / 4 noches\r\n● Salida desde Ciudad de México\r\n● Vuelo redondo México – Nueva York – México\r\n● Equipaje de mano de hasta 10 kg\r\n● 4 noches de alojamiento en The New Yorker\r\n● Traslado de llegada y salida\r\n● Tour Alto y Bajo de Manhattan de 4 horas\r\n● Desde $1,958 USD por persona en ocupación doble\r\n● Impuestos aéreos: $499 USD por persona\r\n\r\nUna experiencia ideal para comenzar el año en una ciudad llena de movimiento, espectáculos, luces y lugares emblemáticos.\r\n\r\nViajar es Sentir.','Políticas de viaje\r\nLas tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. El hotel indicado es de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Impuestos aéreos de $499 USD por persona.\r\n● Cena de fin de año en crucero.\r\n● Propinas.\r\n● Seguro de viaje.\r\n● Alimentos.\r\n● Cualquier servicio no especificado.\r\n● Resort fee, cobrado directamente al pasajero por habitación y por noche.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1958',NULL,'0','0','0','2026-10-01','2026-10-31','2026-10-01','2026-10-31','2026-12-30','5','4' )
+[05-Oct-2026 12:44:51 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','NEW YORK','New york - año nuevo','Recibe el Año Nuevo en Nueva York y vive una experiencia inolvidable en una de las ciudades más icónicas del mundo. Disfruta 5 días y 4 noches en Manhattan, con vuelo, hospedaje, traslados y tour por los principales atractivos de la ciudad.','Vive Año Nuevo en Nueva York y celebra una de las fechas más especiales del año rodeado de luces, energía y algunos de los lugares más famosos de Manhattan.\r\n\r\nDurante 5 días y 4 noches, podrás disfrutar de la ciudad, vivir el ambiente de fin de año y recorrer diferentes zonas de Nueva York. El itinerario contempla alojamiento en The New Yorker, traslados de llegada y salida, además de un Tour Alto y Bajo de Manhattan de 4 horas.     ITINERARIO NY AÑO NUEVO\r\n\r\nDurante el recorrido conocerás sitios como Central Park, Lincoln Center, Strawberry Fields, Harlem, Rockefeller Center, Madison Square, Empire State, Greenwich Village, Soho, Chinatown, Little Italy, Wall Street, Memorial 9/11, Oculus, Battery Park y la zona de la Estatua de la Libertad.\r\n\r\n● Viaje del 30 de diciembre de 2026 al 3 de enero de 2027\r\n● 5 días / 4 noches\r\n● Salida desde Ciudad de México\r\n● Vuelo redondo México – Nueva York – México\r\n● Equipaje de mano de hasta 10 kg\r\n● 4 noches de alojamiento en The New Yorker\r\n● Traslado de llegada y salida\r\n● Tour Alto y Bajo de Manhattan de 4 horas\r\n● Desde $1,958 USD por persona en ocupación doble\r\n● Impuestos aéreos: $499 USD por persona\r\n\r\nUna experiencia ideal para comenzar el año en una ciudad llena de movimiento, espectáculos, luces y lugares emblemáticos.\r\n\r\nViajar es Sentir.','Políticas de viaje\r\nLas tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. El hotel indicado es de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Impuestos aéreos de $499 USD por persona.\r\n● Cena de fin de año en crucero.\r\n● Propinas.\r\n● Seguro de viaje.\r\n● Alimentos.\r\n● Cualquier servicio no especificado.\r\n● Resort fee, cobrado directamente al pasajero por habitación y por noche.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1958',NULL,'0','0','0','2026-10-01','2026-10-31','2026-10-01','2026-10-31','2026-12-30','5','4' )
+[05-Oct-2026 12:45:09 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','NEW YORK','New york - año nuevo','Recibe el Año Nuevo en Nueva York y vive una experiencia inolvidable en una de las ciudades más icónicas del mundo. Disfruta 5 días y 4 noches en Manhattan, con vuelo, hospedaje, traslados y tour por los principales atractivos de la ciudad.','Vive Año Nuevo en Nueva York y celebra una de las fechas más especiales del año rodeado de luces, energía y algunos de los lugares más famosos de Manhattan.\r\n\r\nDurante 5 días y 4 noches, podrás disfrutar de la ciudad, vivir el ambiente de fin de año y recorrer diferentes zonas de Nueva York. El itinerario contempla alojamiento en The New Yorker, traslados de llegada y salida, además de un Tour Alto y Bajo de Manhattan de 4 horas.     ITINERARIO NY AÑO NUEVO\r\n\r\nDurante el recorrido conocerás sitios como Central Park, Lincoln Center, Strawberry Fields, Harlem, Rockefeller Center, Madison Square, Empire State, Greenwich Village, Soho, Chinatown, Little Italy, Wall Street, Memorial 9/11, Oculus, Battery Park y la zona de la Estatua de la Libertad.\r\n\r\n● Viaje del 30 de diciembre de 2026 al 3 de enero de 2027\r\n● 5 días / 4 noches\r\n● Salida desde Ciudad de México\r\n● Vuelo redondo México – Nueva York – México\r\n● Equipaje de mano de hasta 10 kg\r\n● 4 noches de alojamiento en The New Yorker\r\n● Traslado de llegada y salida\r\n● Tour Alto y Bajo de Manhattan de 4 horas\r\n● Desde $1,958 USD por persona en ocupación doble\r\n● Impuestos aéreos: $499 USD por persona\r\n\r\nUna experiencia ideal para comenzar el año en una ciudad llena de movimiento, espectáculos, luces y lugares emblemáticos.\r\n\r\nViajar es Sentir.','Políticas de viaje\r\nLas tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. El hotel indicado es de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Impuestos aéreos de $499 USD por persona.\r\n● Cena de fin de año en crucero.\r\n● Propinas.\r\n● Seguro de viaje.\r\n● Alimentos.\r\n● Cualquier servicio no especificado.\r\n● Resort fee, cobrado directamente al pasajero por habitación y por noche.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','1958',NULL,'0','0','1','2026-10-01','2026-10-31','2026-10-01','2026-10-31','2026-12-30','5','4' )
+[05-Oct-2026 12:45:25 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_publicacion,fecha_fin_publicacion,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'2','NEW YORK','New york - año nuevo','Recibe el Año Nuevo en Nueva York y vive una experiencia inolvidable en una de las ciudades más icónicas del mundo. Disfruta 5 días y 4 noches en Manhattan, con vuelo, hospedaje, traslados y tour por los principales atractivos de la ciudad.','Vive Año Nuevo en Nueva York y celebra una de las fechas más especiales del año rodeado de luces, energía y algunos de los lugares más famosos de Manhattan.\r\n\r\nDurante 5 días y 4 noches, podrás disfrutar de la ciudad, vivir el ambiente de fin de año y recorrer diferentes zonas de Nueva York. El itinerario contempla alojamiento en The New Yorker, traslados de llegada y salida, además de un Tour Alto y Bajo de Manhattan de 4 horas.     ITINERARIO NY AÑO NUEVO\r\n\r\nDurante el recorrido conocerás sitios como Central Park, Lincoln Center, Strawberry Fields, Harlem, Rockefeller Center, Madison Square, Empire State, Greenwich Village, Soho, Chinatown, Little Italy, Wall Street, Memorial 9/11, Oculus, Battery Park y la zona de la Estatua de la Libertad.\r\n\r\n● Viaje del 30 de diciembre de 2026 al 3 de enero de 2027\r\n● 5 días / 4 noches\r\n● Salida desde Ciudad de México\r\n● Vuelo redondo México – Nueva York – México\r\n● Equipaje de mano de hasta 10 kg\r\n● 4 noches de alojamiento en The New Yorker\r\n● Traslado de llegada y salida\r\n● Tour Alto y Bajo de Manhattan de 4 horas\r\n● Desde $1,958 USD por persona en ocupación doble\r\n● Impuestos aéreos: $499 USD por persona\r\n\r\nUna experiencia ideal para comenzar el año en una ciudad llena de movimiento, espectáculos, luces y lugares emblemáticos.\r\n\r\nViajar es Sentir.\r\n','Políticas de viaje\r\nLas tarifas publicadas corresponden al precio por persona en paquete y con base en ocupación doble. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso. El hotel indicado es de referencia y la selección final dependerá de disponibilidad.\r\n\r\nNo incluye\r\n● Impuestos aéreos de $499 USD por persona.\r\n● Cena de fin de año en crucero.\r\n● Propinas.\r\n● Seguro de viaje.\r\n● Alimentos.\r\n● Cualquier servicio no especificado.\r\n● Resort fee, cobrado directamente al pasajero por habitación y por noche.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.\r\n','1958',NULL,'0','0','1','2026-10-01','2026-10-31','2026-10-01','2026-10-31','2026-12-30','5','4' )
+[05-Oct-2026 12:55:34 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 12:56:04 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 12:56:24 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 12:56:30 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 12:56:40 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:08:12 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:08:12 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:08:32 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:08:32 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:09:39 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:09:39 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:10:18 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:10:18 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:10:40 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:10:40 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:10:59 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:10:59 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:11:04 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:11:04 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:11:27 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:11:27 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:11:37 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:11:48 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:11:48 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:12:05 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:12:46 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:12:46 America/Monterrey] guardar_paquete: La fecha de regreso no puede ser anterior a la de salida.
+[05-Oct-2026 13:12:56 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:13:16 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:13:33 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:13:49 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:14:08 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:20:13 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:20:13 America/Monterrey] guardar_paquete: Error SQL: Column 'precio_oferta' cannot be null | Consulta: INSERT INTO paquetes ( id_agencia,id_categoria,destino,titulo,descripcion_corta,descripcion_completa,politicas,precio,precio_oferta,destacado,orden_destacado,estatus,fecha_inicio_vigencia,fecha_fin_vigencia,fecha_viaje,duracion_dias,duracion_noches )  VALUES ( NULL,'1','Zacatecas','Zacatecas fantastico','Descubre Zacatecas en una ruta llena de historia, arquitectura y tradición. Recorre su centro histórico, conoce el Cerro de la Bufa, la Mina El Edén, Guadalupe, Jerez, La Quemada y otros sitios emblemáticos durante 5 días y 4 noches.','Vive Zacatecas Fantástico y descubre una de las ciudades coloniales más representativas de México, acompañada de pueblos mágicos, zonas arqueológicas y sitios llenos de historia.\r\n\r\nDurante 5 días y 4 noches, conocerás algunos de los principales atractivos de Zacatecas y sus alrededores. El recorrido incluye visitas al Cerro de la Bufa, el Teleférico, la Mina El Edén, el Pueblo Mágico de Guadalupe, la Zona Arqueológica de La Quemada, Jerez, Fresnillo y el Santuario de Plateros, además de recorridos panorámicos por el centro histórico de Zacatecas.\r\n\r\nLugares visitados\r\nCentro Histórico de Zacatecas, Cerro de la Bufa, Teleférico de Zacatecas, Mina El Edén, Pueblo Mágico de Guadalupe, Zona Arqueológica de La Quemada, Pueblo Mágico de Jerez, Santuario del Niño de Atocha en Plateros\r\n\r\nDetalles del paquete\r\n● 5 días / 4 noches\r\n● 4 noches de alojamiento con desayuno\r\n● Traslados aeropuerto – hotel – aeropuerto\r\n● Tours de acuerdo con el número de noches\r\n● Transportación y entradas a los atractivos incluidos\r\n● Guía durante los recorridos\r\n● Recorrido panorámico por la ciudad\r\n● Seguro carretero\r\n● Desde $10,845 MXN por persona en ocupación doble\r\n\r\nUna opción ideal para quienes quieren descubrir la historia, arquitectura y cultura de Zacatecas en una ruta completa y organizada.\r\n\r\nViajar es Sentir.\r\n\r\n\r\n','Las tarifas publicadas corresponden al precio por persona en paquete, cotizadas en moneda nacional y con base en ocupación doble. La tarifa puede variar de acuerdo con el hotel seleccionado y el tipo de ocupación. Todos los precios están sujetos a disponibilidad y pueden modificarse sin previo aviso.\r\n\r\nNo incluye\r\n● Boletos de avión nacionales y/o internacionales desde la ciudad de origen.\r\n● Excursiones no indicadas en el itinerario u opcionales.\r\n● Extras en hoteles.\r\n● Propinas a guías y choferes.\r\n● Comidas.\r\n\r\nConsulta nuestros Términos y Condiciones para conocer las políticas de reservación, pagos, cambios y cancelaciones.','10845',NULL,'0','0','1',NULL,NULL,NULL,NULL,NULL )
+[05-Oct-2026 13:20:39 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
+[05-Oct-2026 13:20:50 America/Monterrey] PHP Warning:  Undefined array key "c_moneda" in /home/todovia1/public_html/admin/paquetes.php on line 285
